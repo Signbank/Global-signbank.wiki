@@ -12,6 +12,6 @@ The easiest way to do this is probably [SFTP](http://ponyland.science.ru.nl/wiki
 
 ### Step 2. Move the videos into Signbank 
 
-Command: http://signbank.science.ru.nl/import_videos/ (works from your browser)
+Command: http://signbank.science.ru.nl/dictionary/import_videos/ (works from your browser)
 
 If you get 'permission denied', the webserver doesn't have rights to move your files. You can change the permissions in your FTP tool. 
