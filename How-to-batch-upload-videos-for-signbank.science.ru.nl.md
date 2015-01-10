@@ -14,4 +14,6 @@ The easiest way to do this is probably [SFTP](http://ponyland.science.ru.nl/wiki
 
 Command: http://signbank.science.ru.nl/dictionary/import_videos/ (works from your browser)
 
-If you get 'permission denied', the webserver doesn't have rights to move your files. You can change the permissions in your FTP tool. 
+If you get 'permission denied', the webserver doesn't have rights to move your files. You can change the permissions in your FTP tool.
+
+Video files that already exist will be overwritten.
