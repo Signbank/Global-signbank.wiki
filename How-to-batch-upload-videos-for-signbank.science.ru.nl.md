@@ -20,4 +20,4 @@ Video files that already exist will be overwritten.
 
 Uploading stops when a mismatch between file name and existing glosses is encountered. After this mismatch is resolved, uploading can be restarted to process the remaining files.
 
-Video files that are correctly uploaded will be moved to ../glossvideo, where they are sorted in subdirectories by the first two characters of the gloss (../glossvideo/AA, ../glossvideo/AB, etc.)
+Video files that are correctly uploaded will be moved to ../glossvideo, where they are sorted in subdirectories by the first two characters of the gloss (../glossvideo/AA, ../glossvideo/AB, etc.). As with uploading in the Edit Sign page, videos are suffixed with the numerical ID of the lexical entry (e.g. AANKLEDEN-A-384.mp4).
