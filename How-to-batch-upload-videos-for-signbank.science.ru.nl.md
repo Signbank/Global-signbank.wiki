@@ -17,3 +17,7 @@ Command: http://signbank.science.ru.nl/dictionary/import_videos/ (works from you
 If you get 'permission denied', the webserver doesn't have rights to move your files. You can change the permissions in your FTP tool.
 
 Video files that already exist will be overwritten.
+
+Uploading stops when a mismatch between file name and existing glosses is encountered. After this mismatch is resolved, uploading can be restarted to process the remaining files.
+
+Video files that are correctly uploaded will be moved to ../glossvideo, where they are sorted in subdirectories by the first two characters of the gloss (../glossvideo/AA, ../glossvideo/AB, etc.)
