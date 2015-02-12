@@ -38,4 +38,4 @@ If you need help with this step (for example, if you need to be added to wwwsign
 
 ## Step 5: Refresh two times
 
-After an erased cache, for Signbank Apache needs at least one and often two requests before it functions normally. It is unclear to me why this is the case. Don't get scared by the error messages; the third time everything works as before.
+After an erased cache, for Signbank Apache needs at least one and often two requests before it functions normally. It is unclear to me why this is the case. In practice this means you have to refresh the page a few times, and don't get scared by the error messages. The third time everything should work as before, but with your new option now visible.
