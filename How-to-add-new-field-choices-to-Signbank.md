@@ -10,7 +10,7 @@ For various fields in Signbank (where field is the property of a particular glos
 
 This article is about how you can extend lists of choices like this. 
 
-Unfortunately, this can not be done in some intuitive admin control panel only. This is because Django options were not designed to be dynamic; in retrospect, we should have used something else for it. However, because this would lead to quite radical and time-consuming changes in both the database and code of the website, I decided it would be better to do it in this clumsy way.
+Unfortunately, this can not be done in some intuitive admin control panel only. This is because Django options were not designed to be dynamic; in retrospect, we should have used something else for it. However, because this would lead to quite radical and time-consuming changes in both the database and code of the website, I decided it would be better to do it in this clumsy way. No coding knowledge needed.
 
 # The steps
 
