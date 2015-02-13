@@ -28,14 +28,10 @@ Now, add a new choice, using the machine value you just picked, and then verify 
 
 ## Step 4: Erase the cache.
 
-Unfortunately, our webserver Apache tries to cache as much of Signbank as possible, so it can deliver its webpages quickly. This means that Apache will remember the old choice lists, and won't show the new one until we tell it something has changed. We can do that by logging into a Pony (from our Ponyland webserver), and then running this command:
+Unfortunately, our webserver Apache tries to cache as much of Signbank as possible, so it can deliver its webpages quickly. This means that Apache will remember the old choice lists, and won't show the new one until we tell it something has changed. We can do this by going to this url:
 
-    touch /www/signbank/live/repo/signbank/signbank/wsgi.py
+http://signbank.science.ru.nl/reload_signbank/
 
-To be able to do this, you need to be in the 'wwwsignbank' group. You can check your groups with the command 'groups'.
-
-If you need help with this step (for example, if you need to be added to wwwsignbank, or need access to Ponyland, contact [Wessel](http://ponyland.science.ru.nl/wiki:ponyland:admin).
-
-## Step 5: Refresh two times
-
-After an erased cache, for Signbank Apache needs at least one and often two requests before it functions normally. It is unclear to me why this is the case. In practice this means you have to refresh the page a few times, and don't get scared by the error messages. The third time everything should work as before, but with your new option now visible.
+In case you're interested, what this does under the hood is:
+* Change the 'Last modified' date of wsgi.py, which is the script that tells Apache what Django wants to show. If this date changes, Apache assumes it must erase its cache.
+* It makes two empty requests via Javascript. This is because, after a cleared cache, the first two requests to Apache/Django always fail. By going to this url you do the two failing requests without having to worry about it, or see the scary error messages.
