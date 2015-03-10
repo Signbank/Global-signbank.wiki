@@ -1,4 +1,4 @@
-This manual assumes you have a [Ponyland](http://ponyland.science.ru.nl) account. If you don't have one, please contact [Wessel](http://ponyland.science.ru.nl/wiki:ponyland:admin).
+This manual assumes you have a [Ponyland](http://ponyland.science.ru.nl) account. If you don't have one, please contact Onno, who will have Wessel create one for you.
 
 ### Step 1. Put the files on Ponyland
 
