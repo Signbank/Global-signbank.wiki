@@ -1,10 +1,10 @@
-Signbanks translation files can be found in the Signbank reposority, in 
+Signbanks translation files can be found in the Signbank repository, in 
 
     conf/locale/<LANGUAGE_IDENTIFIER>/LC_MESSAGE/django.mo
 
 The language identifier for Dutch is 'nl', making the full path on Applejack:
 
-   /www/signbank/live/repo/signbank/conf/locale/<LANGUAGE_IDENTIFIER>/LC_MESSAGE/django.mo
+   /www/signbank/live/repo/signbank/conf/locale/nl/LC_MESSAGE/django.mo
 
 The file can also be edited on Github: https://github.com/Woseseltops/signbank/edit/master/conf/locale/nl/LC_MESSAGES/django.po
 
