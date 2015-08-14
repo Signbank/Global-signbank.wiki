@@ -4,11 +4,11 @@ Getting started
 ---------------
 
 ### With Django
-If you know Python, but are new to Django, we highly encourage you the Django tutorial https://docs.djangoproject.com/en/1.8/intro/tutorial01/ . It's really well written, you'll love it.
+If you know Python, but are new to Django, we highly encourage you to go through the Django tutorial https://docs.djangoproject.com/en/1.8/intro/tutorial01/ . It's really well written, you'll love it.
 
 ### With Signbank
 Signbank differs in a few ways from typical Django projects:
-* Signbank uses multiple settings files: a base.py settings file for Django related settings, and a develop.py settings file for Signbank related settings. Other files, like production.py, do not seem to be used (and not needed either, because at the time of writing we are still in the development phase).
+* Signbank uses multiple settings files: a base.py settings file for Django related settings, and a develop.py settings file for Signbank related settings. Other files, like production.py, do not seem to be used (and are not needed either, because at the time of writing we are still in the development phase).
 * There is no manage.py file in the bin folder. Instead, we use develop.py.
 * Most of the important work is being done in the dictionary folder. This is where all signs and sign operations are defined.
 * For the layout, Bootstrap is used. In some places, there is both a _templates_ and a _bootstrap_templates_ folder (same with css); pick the bootstrap one.
@@ -17,7 +17,7 @@ Signbank differs in a few ways from typical Django projects:
 Adjusting models
 ----------------
 
-When creating a fork, chances are the first thing you'll change is the gloss model; every research community wants to save its own information about signs. However, changing models with an existing database is not the easiest thing to do in Django, in particular in the older version of Django Signbank is still using. These are the steps:
+When creating a fork, chances are the first thing you'll change is the gloss model; every research community will have a different take on the description of signs. However, changing models with an existing database is not the easiest thing to do in Django, in particular in the older version of Django that Signbank is still using. These are the steps:
 
 1. Make a local copy of Signbank
 2. bin/development.py migrate --fake
