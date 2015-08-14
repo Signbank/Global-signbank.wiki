@@ -14,6 +14,7 @@ Signbank differs in a few ways from typical Django projects:
 * Signbank uses multiple settings files: a base.py settings file for Django related settings, and a develop.py settings file for Signbank related settings. Other files, like production.py, do not seem to be used (and not needed either, because at the time of writing we are still in the development phase).
 * There is no manage.py file in the bin folder. Instead, we use develop.py.
 * Most of the important work is being done in the dictionary folder. This is where all signs and sign operations are defined.
+* For the layout, Bootstrap is used. In some places, there is both a _templates_ and a _bootstrap_templates_ folder (same with css); pick the bootstrap one.
 * Various field choices (https://docs.djangoproject.com/en/1.8/ref/models/fields/#django.db.models.Field.choices) are not static, but dynamically read from a Django database, and editable in the Django admin. See https://github.com/Woseseltops/signbank/wiki/How-to-add-new-field-choices-to-Signbank .
 
 Adjusting models
