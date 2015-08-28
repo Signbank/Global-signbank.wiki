@@ -24,6 +24,8 @@ When creating a fork, chances are the first thing you'll change is the gloss mod
 3. bin/development.py schemamigration dictionary --auto
 4. bin/development.py migrate dictionary
 
+This assumes you do have all migration files. If not, see https://github.com/Woseseltops/signbank/wiki/What-to-do-with-missing-migration-files .
+
 Locales
 -------
 
