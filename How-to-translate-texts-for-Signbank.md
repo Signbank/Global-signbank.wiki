@@ -21,7 +21,7 @@ Changes to the .po file won't be visible automatically; it needs to be compiled.
 
 .
 
-    cd /vol/www/signbank/live/
+    cd /www/signbank/live/
     source virtualenv/signbank/bin/activate
     cd repo/signbank/
     python bin/develop.py compilemessages
