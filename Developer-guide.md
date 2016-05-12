@@ -20,13 +20,13 @@ To run things locally, you need to make sure you:
 * Adjust the settings in the settings folder (make a new *.py file)
 * Get the right version of all dependencies. These are known to work (and note: not the newest versions):
 
-django 1.6.1
-django-tagging 0.3.4
-django-reversion 1.8.5
-django-summernote 0.5.15
-django-bootstrap3 4.11.0
+  * django 1.6.1
+  * django-tagging 0.3.4
+  * django-reversion 1.8.5
+  * django-summernote 0.5.15
+  * django-bootstrap3 4.11.0
 
-But see issue #154
+But see issue #154 .
 
 Adjusting models
 ----------------
