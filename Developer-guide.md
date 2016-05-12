@@ -13,6 +13,21 @@ Signbank differs in a few ways from typical Django projects:
 * For the layout, Bootstrap is used.
 * Various field choices (https://docs.djangoproject.com/en/1.8/ref/models/fields/#django.db.models.Field.choices) are not static, but dynamically read from a Django database, and editable in the Django admin. See https://github.com/Woseseltops/signbank/wiki/How-to-add-new-field-choices-to-Signbank .
 
+Running it locally
+------------------
+
+To run things locally, you need to make sure you:
+* Adjust the settings in the settings folder (make a new *.py file)
+* Get the right version of all dependencies. These are known to work (and note: not the newest versions):
+
+django 1.6.1
+django-tagging 0.3.4
+django-reversion 1.8.5
+django-summernote 0.5.15
+django-bootstrap3 4.11.0
+
+But see issue #154
+
 Adjusting models
 ----------------
 
