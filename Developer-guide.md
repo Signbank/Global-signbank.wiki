@@ -17,7 +17,11 @@ Running it locally
 ------------------
 
 To run things locally, you need to make sure you:
-* Adjust the settings in the settings folder (make a new *.py file)
+* Adjust the settings in the settings folder
+  * Add your own ngt_local.py or asl_local.py
+     * Adjust the values for ROOT and BASE_DIR to reflect your local file system
+     * Set URL to '' (empty) to make sure Django serves on your localhost
+  * Change __init__.py to load your ngt_local.py or asl_local.py
 * Get the right version of all dependencies. These are known to work (and note: not the newest versions):
 
   * django 1.6.1
