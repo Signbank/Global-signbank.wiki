@@ -24,7 +24,7 @@ Changes to the .po file won't be visible automatically; it needs to be compiled.
     cd /www/signbank/live/
     source virtualenv/signbank/bin/activate
     cd repo/signbank/
-    python bin/develop.py compilemessages
+    python bin/develop.py compilemessages -l nl
 
 And afterwards, you should go to http://signbank.science.ru.nl/reload_signbank/
 
