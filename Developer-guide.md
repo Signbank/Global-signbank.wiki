@@ -56,3 +56,18 @@ Apache and caching
 ------------------
 
 Signbank is used and developed together with Apache. Apache caches all Python scripts and modules, and thus will not be aware of chances to the code until it is restarted. This is problematic, because on the machine where Signbank is running we do not have enough rights to restart Apache. The solution is to 'touch' the wsgi.py file, which updates its modification date, and this way apparently makes Apache realize it should reload all Python scripts and modules. We even made a view to do this: http://signbank.science.ru.nl/reload_signbank/
+
+Serving media files
+-------------------
+
+As recommended, Django is not used for serving media files. However, this turned out to be problematic when it comes to serving videos and images, as they should only be accessible when the user is logged in... and to know whether a user has access we need Django. We solved this with a solution with X-sendfile inspired by this Stack Overflow post: http://stackoverflow.com/questions/1156246/having-django-serve-downloadable-files#answer-1158750 . When using Apache to serve, this requires the following installation:
+
+  wget https://tn123.org/mod_xsendfile/mod_xsendfile.c
+  apxs -cia mod_xsendfile.c
+
+And the following Apache configuration
+
+  XSendFile on
+  XSendFilePath <INSERT WRITABLE_FOLDER_LOCATION HERE>  
+
+At the Django side, we use the so-called 'protected_media' view which can found under the dictionary views.
