@@ -71,3 +71,13 @@ And the following Apache configuration
     XSendFilePath <INSERT WRITABLE_FOLDER_LOCATION HERE>
 
 At the Django side, we use the so-called 'protected_media' view which can found under the dictionary views.
+
+HTTPS and Java 1.6 
+------------------
+If you are using software that is bound to Java 1.6 (or lower) and that connects to Signbank (e.g. Elan on Mac OSX, https://tla.mpi.nl/tools/tla-tools/elan/) you run into problems concerning the certificate of the HTTPS connection (using SSL/TLS). 
+
+So far attempts to solve this on the client side have been to no avail. Therefore a workaround is carried out for NGT Signbank. This involves installing a smaller prime key in the Signbank HTTPS certificate. This is described on http://httpd.apache.org/docs/current/ssl/ssl_faq.html#javadh. When using Apache, it comes down to the following:
+
+1. running the command `openssl dhparam 1024`
+2. and adding the part of the output of this command between and including the lines "BEGIN DH PARAMETERS" and "END
+DH PARAMETERS" to the end of the first certificate file that the Apache conf file for Signbank refers to.
