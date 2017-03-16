@@ -36,8 +36,8 @@ Note: after the upgrade, the required dependency versions are:
 
   * django 1.10 (not achieved yet at the time of writing)
   * django-tagging 0.4.5
-  * django-reversion 1.8.5
-  * django-summernote 0.5.15
+  * django-reversion 2.0.8
+  * django-summernote 0.8.6
   * django-bootstrap3 4.11.0
 
 Adjusting models
