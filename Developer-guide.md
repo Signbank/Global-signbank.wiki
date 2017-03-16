@@ -32,6 +32,14 @@ To run things locally, you need to make sure you:
 
 But see issue #154 .
 
+Note: after the upgrade, the required dependency versions are:
+
+  * django 1.10 (not achieved yet at the time of writing)
+  * django-tagging 0.4.5
+  * django-reversion 1.8.5
+  * django-summernote 0.5.15
+  * django-bootstrap3 4.11.0
+
 Adjusting models
 ----------------
 
