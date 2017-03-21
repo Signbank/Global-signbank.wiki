@@ -34,7 +34,7 @@ But see issue #154 .
 
 Note: after the upgrade, the required dependency versions are:
 
-  * django 1.10 (not achieved yet at the time of writing)
+  * django 1.10
   * django-tagging 0.4.5
   * django-reversion 2.0.8
   * django-summernote 0.8.6
