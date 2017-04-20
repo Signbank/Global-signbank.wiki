@@ -22,23 +22,22 @@ To run things locally, you need to make sure you:
      * Adjust the values for ROOT and BASE_DIR to reflect your local file system
      * Set URL to '' (empty) to make sure Django serves on your localhost
   * Change __init__.py to load your ngt_local.py or asl_local.py
-* Get the right version of all dependencies. These are known to work (and note: not the newest versions):
+* Get the right versions:
+  * Python 3 (we are using 3.4, but will probably also work with later versions)
+  * django 1.11
+  * django-tagging 0.4.5
+  * django-reversion 2.0.8
+  * django-summernote 0.8.6
+  * django-bootstrap3 8.2.1
+
+
+In case you're using an older Signbank. Before the upgrade in #154, these were our versions:
 
   * django 1.6.1
   * django-tagging 0.3.4
   * django-reversion 1.8.5
   * django-summernote 0.5.15
   * django-bootstrap3 4.11.0
-
-But see issue #154 .
-
-Note: after the upgrade, the required dependency versions are:
-
-  * django 1.10
-  * django-tagging 0.4.5
-  * django-reversion 2.0.8
-  * django-summernote 0.8.6
-  * django-bootstrap3 8.2.1
 
 Adjusting models
 ----------------
