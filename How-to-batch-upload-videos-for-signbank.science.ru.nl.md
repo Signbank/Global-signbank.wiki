@@ -2,7 +2,7 @@ This manual assumes you have a [Ponyland](http://ponyland.science.ru.nl) account
 
 ### Step 1. Put the files on Ponyland
 
-Location: /www/signbank/live/writable/import_videos
+Location: /scratch2/www/signbank/writable/import_videos
 
 The easiest way to do this is probably [SFTP](http://ponyland.science.ru.nl/wiki:ponyland:sftp). If the instructions on that page are not sufficient, let [Wessel](http://ponyland.science.ru.nl/wiki:ponyland:admin) know, and he will add more details. For now, just remember:
 
