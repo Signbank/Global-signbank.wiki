@@ -1,6 +1,7 @@
 These were the exact commands needed to install Signbank on (1) RHEL7 on a (2) new VM with full rights (neither of which are requirements for Signbank), July 2017:
 
-```#Install Python
+```
+#Install Python
 sudo yum install python34
 sudo yum install python34-setuptools
 
@@ -11,3 +12,4 @@ sudo pip3 install virtualenvwrapper
 
 #Install Apache
 sudo yum install httpd
+```
