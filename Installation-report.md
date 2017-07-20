@@ -1,4 +1,4 @@
-These were the exact commands needed to install Signbank on (1) RHEL7 on a (2) new VM with full rights (neither of which are requirements for Signbank), July 2017:
+These were the exact commands needed to install Signbank on (1) RHEL7 on a (2) new VM with full rights (neither of which are requirements for Signbank), July 2017. That is, this page is intended to be helpful for future Signbank installations, but might not be fully up-to-date.
 
 ```
 #Install Python
