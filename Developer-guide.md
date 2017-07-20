@@ -40,6 +40,8 @@ In case you're using an older Signbank. Before the upgrade in #154, these were o
   * django-summernote 0.5.15
   * django-bootstrap3 4.11.0
 
+For more installation instruction, see also this https://github.com/Signbank/NGT-signbank/wiki/Installation-report . 
+
 Adjusting models
 ----------------
 
