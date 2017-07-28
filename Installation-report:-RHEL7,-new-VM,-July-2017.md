@@ -4,14 +4,13 @@ These were the exact commands needed to install Signbank on (1) RHEL7 on a (2) n
 #Install Python
 sudo yum install python34
 sudo yum install python34-setuptools
+sudo yum install python34-devel
+sudo yum groupinstall "Development Tools"
 
 #Install pip en virtualenv
 sudo easy_install-3.4 pip
 sudo pip3 install virtualenv
 sudo pip3 install virtualenvwrapper
-
-#Install Apache
-sudo yum install httpd
 
 #Setup the virtualenv (setting the rights correctly omitted)
 cd /var/www
@@ -20,7 +19,26 @@ cd signbank
 source bin/activate
 pip install django django-tagging django-reversion django-summernote django-bootstrap3 
 
+#Install Apache & uWSGI
+sudo yum install httpd
+sudo yum install gcc #For uwsgi compilation
+pip install https://projects.unbit.it/downloads/uwsgi-lts.tar.gz
+mkdir /var/www/signbank/logs
+
 #Setup the application itself
 git clone https://github.com/Signbank/NGT-signbank.git repo
 mkdir writable/
+```
+
+The UWSGI start shell script
+```
+uwsgi --virtualenv /var/www/signbank/\
+      --socket 127.0.0.1:{PORT_REDACTED}\
+      --chdir /var/www/signbank/repo\
+      --wsgi-file /var/www/signbank/repo/signbank/wsgi.py\
+      --logto /var/www/signbank/logs/uwsgi.log --log-date --log-5xx --master\
+      --processes 4\
+      --threads 4\
+      --need-app\
+      --static-map /static=/var/www/signbank/repo/media
 ```
