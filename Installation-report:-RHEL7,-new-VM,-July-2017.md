@@ -12,4 +12,15 @@ sudo pip3 install virtualenvwrapper
 
 #Install Apache
 sudo yum install httpd
+
+#Setup the virtualenv (setting the rights correctly omitted)
+cd /var/www
+virtualenv -p python3 signbank
+cd signbank
+source bin/activate
+pip install django django-tagging django-reversion django-summernote django-bootstrap3 
+
+#Setup the application itself
+git clone https://github.com/Signbank/NGT-signbank.git repo
+mkdir writable/
 ```
