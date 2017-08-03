@@ -30,6 +30,31 @@ git clone https://github.com/Signbank/NGT-signbank.git repo
 mkdir writable/
 ```
 
+Apache configuration in `/etc/httpd/conf/httpd.conf`
+
+```
+LoadModule proxy_uwsgi_module modules/mod_proxy_uwsgi.so
+
+<VirtualHost *:80>
+  ServerName {SERVER_REDACTED}
+
+  ErrorLog      /var/www/signbank/logs/error.log
+  CustomLog     /var/www/signbank/logs/access.log combined
+
+  #DocumentRoot /var/www/signbank/htdocs/
+
+  Proxypass /static !
+  ProxyPass / uwsgi://127.0.0.1:{PORT_REDACTED}/
+
+  Alias /static /var/www/signbank/repo/media
+
+  <Directory "/var/www/signbank/repo/media">
+      AllowOverride       Limit AuthConfig FileInfo Indexes
+  </Directory>
+
+</VirtualHost>
+```
+
 The UWSGI start shell script
 ```
 uwsgi --virtualenv /var/www/signbank/\
