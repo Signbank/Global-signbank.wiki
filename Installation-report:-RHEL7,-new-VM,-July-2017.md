@@ -29,6 +29,12 @@ mkdir /var/www/signbank/logs
 #Setup the application itself
 git clone https://github.com/Signbank/NGT-signbank.git repo
 mkdir writable/
+
+#Start running an uwsgi server in a screen process
+sudo yum install screen
+screen -S signbank
+source /var/www/signbank/bin/activate #enter the virtualenv
+sh start_uwsgi.sh
 ```
 
 Apache configuration in `/etc/httpd/conf/httpd.conf`
