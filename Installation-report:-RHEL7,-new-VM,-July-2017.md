@@ -22,6 +22,7 @@ pip install django django-tagging django-reversion django-summernote django-boot
 #Install Apache & uWSGI
 sudo yum install httpd
 sudo yum install gcc #For uwsgi compilation
+sudo yum install mod_proxy_uwsgi
 pip install https://projects.unbit.it/downloads/uwsgi-lts.tar.gz
 mkdir /var/www/signbank/logs
 
