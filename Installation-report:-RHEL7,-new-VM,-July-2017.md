@@ -19,8 +19,9 @@ cd signbank
 source bin/activate
 pip install django django-tagging django-reversion django-summernote django-bootstrap3 
 
-#Install Apache & uWSGI
+#Install Apache, with uWSGI and xsendfile
 sudo yum install httpd
+sudo yum install httpd-devel
 sudo yum install gcc #For uwsgi compilation
 sudo yum install mod_proxy_uwsgi
 pip install https://projects.unbit.it/downloads/uwsgi-lts.tar.gz
