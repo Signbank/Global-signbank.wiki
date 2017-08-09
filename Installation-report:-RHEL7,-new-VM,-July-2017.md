@@ -26,9 +26,13 @@ sudo yum install mod_proxy_uwsgi
 pip install https://projects.unbit.it/downloads/uwsgi-lts.tar.gz
 mkdir /var/www/signbank/logs
 
-#Setup the application itself
+#Setup the application itself (filling the writable folder omitted)
 git clone https://github.com/Signbank/NGT-signbank.git repo
 mkdir writable/
+
+#Make a symlink to the admin static files
+cd /var/www/signbank/repo/media
+ln -s ../../lib/python3.4/site-packages/django/contrib/admin/static/admin/
 
 #Start running an uwsgi server in a screen process
 sudo yum install screen
