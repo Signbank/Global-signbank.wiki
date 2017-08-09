@@ -19,9 +19,11 @@ cd signbank
 source bin/activate
 pip install django django-tagging django-reversion django-summernote django-bootstrap3 
 
-#Install Apache, with uWSGI and xsendfile
+#Install Apache, with xsendfile & uWSGI 
 sudo yum install httpd
 sudo yum install httpd-devel
+wget https://tn123.org/mod_xsendfile/mod_xsendfile.c
+apxs -cia mod_xsendfile.c
 sudo yum install gcc #For uwsgi compilation
 sudo yum install mod_proxy_uwsgi
 pip install https://projects.unbit.it/downloads/uwsgi-lts.tar.gz
@@ -46,6 +48,7 @@ Apache configuration in `/etc/httpd/conf/httpd.conf`
 
 ```
 LoadModule proxy_uwsgi_module modules/mod_proxy_uwsgi.so
+LoadModule xsendfile_module   /usr/lib64/httpd/modules/mod_xsendfile.so
 
 <VirtualHost *:80>
   ServerName {SERVER_REDACTED}
@@ -54,6 +57,9 @@ LoadModule proxy_uwsgi_module modules/mod_proxy_uwsgi.so
   CustomLog     /var/www/signbank/logs/access.log combined
 
   #DocumentRoot /var/www/signbank/htdocs/
+
+  XSendFile on
+  XSendFilePath /var/www/signbank/writable/
 
   Proxypass /static !
   ProxyPass / uwsgi://127.0.0.1:{PORT_REDACTED}/
