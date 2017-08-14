@@ -31,6 +31,7 @@ To run things locally, you need to make sure you:
   * django-summernote 0.8.6
   * django-bootstrap3 8.2.1
   * djang-modeltranslation 12.1
+  * django-guardian 1.4.9
 
 
 In case you're using an older Signbank. Before the upgrade in #154, these were our versions:
