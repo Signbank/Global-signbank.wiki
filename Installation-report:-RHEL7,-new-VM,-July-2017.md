@@ -17,7 +17,7 @@ cd /var/www
 virtualenv -p python3 signbank
 cd signbank
 source bin/activate
-pip install django django-tagging django-reversion django-summernote django-bootstrap3 
+pip install django django-tagging django-reversion django-summernote django-bootstrap3 django-modeltranslation
 
 #Install Apache, with xsendfile & uWSGI 
 sudo yum install httpd
