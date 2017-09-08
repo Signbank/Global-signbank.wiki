@@ -23,7 +23,7 @@ pip install django django-tagging django-reversion django-summernote django-boot
 sudo yum install httpd
 sudo yum install httpd-devel
 wget https://tn123.org/mod_xsendfile/mod_xsendfile.c
-apxs -cia mod_xsendfile.c
+sudo apxs -cia mod_xsendfile.c
 sudo yum install gcc #For uwsgi compilation
 sudo yum install mod_proxy_uwsgi
 pip install https://projects.unbit.it/downloads/uwsgi-lts.tar.gz
