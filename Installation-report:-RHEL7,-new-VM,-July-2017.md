@@ -37,6 +37,15 @@ mkdir writable/
 cd /var/www/signbank/repo/media
 ln -s ../../lib/python3.4/site-packages/django/contrib/admin/static/admin/
 
+#Installing software for video editing on the fly
+sudo yum install libvorbis yasm freetype zlib bzip2 faac lame speex libvpx libogg  libtheora  x264 XviD openjpeg15 opencore-amr
+wget http://libav.org/releases/libav-10.1.tar.gz
+tar -xvzf libav-10.1.tar.gz
+cd libav-10.1
+./configure
+make
+sudo make install
+
 #Start running an uwsgi server in a screen process
 sudo yum install screen
 screen -S signbank
