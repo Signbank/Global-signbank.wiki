@@ -2,13 +2,22 @@ This manual assumes you have a [Ponyland](http://ponyland.science.ru.nl) account
 
 ### Step 1. Put the files on Ponyland
 
-Location: /scratch2/www/signbank/writable/import_videos
-
 The easiest way to do this is probably [SFTP](http://ponyland.science.ru.nl/wiki:ponyland:sftp). If the instructions on that page are not sufficient, let [Wessel](http://ponyland.science.ru.nl/wiki:ponyland:admin) know, and he will add more details. For now, just remember:
 
 * To use port 22 (the SSH-port, if that means anything to you).
 * That you need to be in the wwwsignbank user group to get access to /www/signbank/ . Feel free to ask [Wessel](http://ponyland.science.ru.nl/wiki:ponyland:admin) . 
-* That the filenames, at least before the extension, need to be exactly the same as the glosses in Signbank.
+
+Base location to upload to: /scratch2/www/signbank/writable/import_videos
+
+Then:
+1. If necessary, create a folder with a name equal to the dataset name you want video to be added to.
+2. In this folder, create (if necessary) a folder equal to a three letter language code of the dataset at hand.
+3. In the folders with a three letter language code as name all media file are imported.
+    
+E.g. view the following folder structure: ```<base location>/NGT/eng/HOUSE.mp4```
+     
+where 'NGT' is the name of a dataset and 'eng' is the three letter language code of English which is one of the dataset languages of the dataset 'NGT'.
+
 
 ### Step 2. Move the videos into Signbank 
 
