@@ -1,0 +1,19 @@
+# Introduction
+Anonymous users can only search for and view signs that have been marked as 'Publish in dictionary', through the _Public View_.
+Users that have been assigned a login are a member of one of the five groups below, with increasing permissions from Guest to Publisher. In addition, users of the group Publisher receive the checkmark 'Admin' in their user profile. These 'maximum' permissions assigned to the group can be constrained by setting object permissions per dataset: only Editors with the _Can change_ permission for a given dataset may actually edit signs and morphemes in that dataset. For other datasets, they can either have _View_ permissions or no permission for access at all.
+In the user interface, selecting or deselecting datasets for which View permission has been granted will further constrain search domains.
+
+# Guest
+Guests have the right to log into the system and see signs and morphemes from datasets they have View permissions for. Guests will not be able to export data to CSV or to refresh ECVs.
+
+# Researcher
+Researchers have additional rights to export data to CSV.
+
+# Editor
+Editors in addition have editing access to the datasets for which the _Can change_ object permission has been set, and can refresh the ECV for that dataset.
+
+# Dataset Manager
+Dataset managers have the additional right to control which users have _View_ and _Change_ permissions for the dataset that is assigned to them. [Yet to be implemented, Feb 2018]
+
+# Publisher
+Publishers have additional rights to enter the Django admin and edit users, field values, and tags.
