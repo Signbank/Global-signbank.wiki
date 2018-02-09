@@ -17,4 +17,10 @@ Editors in addition have editing access to the datasets for which the _Can chang
 Dataset managers have the additional right to control which users have _View_ and _Change_ permissions for the dataset that is assigned to them. [Yet to be implemented, Feb 2018]
 
 # Publisher
-Publishers have additional rights to enter the Django admin and edit users, field values, and tags.
+Publishers have additional rights to enter the Django admin and create/edit/delete datasets, users, field values, and tags.
+
+Some related issues:
+* [Create new object permission "manager" #423](https://github.com/Signbank/Global-signbank/issues/423)
+* [Set up a page for Dataset Managers under menu Dataset #422](https://github.com/Signbank/Global-signbank/issues/422)
+* [Set up a moderator-friendly system for accepting new account requests #355](https://github.com/Signbank/Global-signbank/issues/355)
+* [Specify per dataset which field choices can be selected for the each of the phonology fields #340](https://github.com/Signbank/Global-signbank/issues/340)
