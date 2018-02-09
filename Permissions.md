@@ -19,7 +19,7 @@ Dataset managers have the additional right to control which users have _View_ an
 # Publisher
 Publishers have additional rights to enter the Django admin and create/edit/delete datasets, users, field values, and tags.
 
-Some related issues:
+# Some related open issues
 * [Create new object permission "manager" #423](https://github.com/Signbank/Global-signbank/issues/423)
 * [Set up a page for Dataset Managers under menu Dataset #422](https://github.com/Signbank/Global-signbank/issues/422)
 * [Set up a moderator-friendly system for accepting new account requests #355](https://github.com/Signbank/Global-signbank/issues/355)
