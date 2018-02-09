@@ -1,5 +1,5 @@
 # Introduction
-Anonymous users can only search for and view signs that have been marked as 'Publish in dictionary', through the _Public View_.
+Anonymous users can only search for and view signs that have been marked as _Publish in dictionary_ in the _Publication Status_ panel, through the _Public View_.
 
 Users that have been assigned a login are a member of one of the five groups below, with increasing permissions from Guest to Publisher. In addition, users of the group Publisher receive the checkmark 'Admin' in their user profile. These 'maximum' permissions assigned to the group can be constrained by setting object permissions per dataset: only Editors with the _Can change_ permission for a given dataset may actually edit signs and morphemes in that dataset. For other datasets, they can either have _View_ permissions or no permission for access at all.
 In the user interface, selecting or deselecting datasets for which View permission has been granted will further constrain search domains.
