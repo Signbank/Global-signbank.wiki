@@ -8,7 +8,7 @@ In the user interface, selecting or deselecting datasets for which View permissi
 Guests have the right to log into the system and see signs and morphemes from datasets they have View permissions for. Guests will not be able to export data to CSV or to refresh ECVs.
 
 ## Researcher
-Researchers have additional rights to export data to CSV.
+Researchers have additional rights to perform advanced searches and export data to CSV.
 
 ## Editor
 Editors in addition have editing access to the datasets for which the _Can change_ object permission has been set, and can refresh the ECV for that dataset.
