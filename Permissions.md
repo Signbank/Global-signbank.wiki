@@ -17,7 +17,7 @@ Editors in addition have editing access to the datasets for which the _Can chang
 Dataset managers have the additional right to control which users have _View_ and _Change_ permissions for the dataset that is assigned to them. [Yet to be implemented, Feb 2018]
 
 ## Publisher
-??
+Publishers have the additional right to edit page content (like for the home page).
 
 ## Administrators
 Administrator is not a group, but a checkbox that can be checked for individual users to obtain rights to enter the Django admin and create/edit/delete datasets, users, field values, and tags.
