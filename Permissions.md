@@ -13,11 +13,14 @@ Researchers have additional rights to export data to CSV.
 ## Editor
 Editors in addition have editing access to the datasets for which the _Can change_ object permission has been set, and can refresh the ECV for that dataset.
 
-## Dataset Manager
+## Dataset Manager [for Global Signbank, not ASL Signbank]
 Dataset managers have the additional right to control which users have _View_ and _Change_ permissions for the dataset that is assigned to them. [Yet to be implemented, Feb 2018]
 
 ## Publisher
-Publishers have additional rights to enter the Django admin and create/edit/delete datasets, users, field values, and tags.
+??
+
+## Administrators
+Administrator is not a group, but a checkbox that can be checked for individual users to obtain rights to enter the Django admin and create/edit/delete datasets, users, field values, and tags.
 
 # Some related open issues
 * [Create new object permission "manager" #423](https://github.com/Signbank/Global-signbank/issues/423)
