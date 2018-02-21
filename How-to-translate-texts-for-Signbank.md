@@ -34,6 +34,8 @@ Regenerating the .po file
 -------------------------
 
     cd  /www/signbank/live/repo/signbank/
-    python bin/develop.py makemessages -l nl -e .html
+    python bin/develop.py makemessages -l nl
 
 But you can also ask Wessel :)
+
+Troubeshooting: if this gives problems with some Django tests, try adding `-e html`
