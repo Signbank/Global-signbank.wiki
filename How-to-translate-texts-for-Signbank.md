@@ -19,8 +19,6 @@ Making changes visible online
 ------------------------------
 Changes to the .po file won't be visible automatically; it needs to be compiled. This can be done with the commands:
 
-.
-
     cd /www/signbank/live/
     source virtualenv/signbank/bin/activate
     cd repo/signbank/
