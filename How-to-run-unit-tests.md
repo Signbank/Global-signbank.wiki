@@ -1,0 +1,5 @@
+When making a change to Signbank, a lot of things can go wrong. The idea of our test suite is that we can quickly test for an installation if all basic functionality is still working. We a ```tests.py``` file for each application. You can run them all with:
+
+```
+python bin/develop.py test -k
+```
