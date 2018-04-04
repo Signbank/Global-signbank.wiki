@@ -10,8 +10,10 @@ To run only an individual group of tests
 python bin/develop.py test -k signbank.dictionary.tests.BasicCRUDTests
 ```
 
-To create a fresh small test database. Test databases should be small, because the Django testing framework puts everything in one JSON string, which takes several minutes on the full database:
+To create a fresh small test database:
 
 ```
 python repo/signbank/create_test_db.py
 ```
+
+Test databases should be small, because the Django testing framework puts everything in one JSON string, which takes several minutes on the full database.
