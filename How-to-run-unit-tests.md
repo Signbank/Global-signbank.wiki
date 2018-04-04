@@ -3,3 +3,9 @@ When making a change to Signbank, a lot of things can go wrong. The idea of our 
 ```
 python bin/develop.py test -k
 ```
+
+To run only an individual group of tests
+
+```
+python bin/develop.py test -k signbank.dictionary.tests.BasicCRUDTests
+```
