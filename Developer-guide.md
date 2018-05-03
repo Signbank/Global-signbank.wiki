@@ -74,10 +74,10 @@ Serving media files
 
 As recommended, Django is not used for serving media files. However, this turned out to be problematic when it comes to serving videos and images, as they should only be accessible when the user is logged in... and to know whether a user has access we need Django. We solved this with a solution with X-sendfile inspired by this Stack Overflow post: http://stackoverflow.com/questions/1156246/having-django-serve-downloadable-files#answer-1158750 . When using Apache to serve, this requires the following installation:
 
-    wget https://tn123.org/mod_xsendfile/mod_xsendfile.c
+    https://raw.githubusercontent.com/nmaier/mod_xsendfile/master/mod_xsendfile.c
     apxs -cia mod_xsendfile.c
 
-And the following Apache configuration
+This is a recent version of X-sendfile; a (possibly more) stable variant can be found at ``https://tn123.org/mod_xsendfile/mod_xsendfile.c``. And the following Apache configuration
 
     XSendFile on
     XSendFilePath <INSERT WRITABLE_FOLDER_LOCATION HERE>
