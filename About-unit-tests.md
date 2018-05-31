@@ -35,17 +35,17 @@ Also tests whether you can create glosses, using the same requests that are run 
 ### Search For Glosses
 Checks if the search functionality returns the correct things.
 
-###DatasetListView_ECV_export_permission_change_dataset
+### DatasetListView_ECV_export_permission_change_dataset
 Confirms you can only create an export of a dataset when you have the correct permissions for that dataset
 
-###Dataset ListView ECV Export Permission Change Dataset
+### Dataset ListView ECV Export Permission Change Dataset
 Confirms you cannot export a dataset when you have no permission
 
-###Dataset List View Not Logged In ECV Export
+### Dataset List View Not Logged In ECV Export
 Confirms you cannot export a dataset when you are not logged in
 
-###Export CSV
+### Export CSV
 Checks whether a CSV is returned when you export one
 
-###Create And Delete Video
+### Create And Delete Video
 Checks whether you can add and remove videos. 
