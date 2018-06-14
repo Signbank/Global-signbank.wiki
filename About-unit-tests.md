@@ -49,3 +49,6 @@ Checks whether a CSV is returned when you export one
 
 ### Create And Delete Video
 Checks whether you can add and remove videos. 
+
+### Gloss suggestion
+Checks whether the AJAX gloss suggestion helper functionality is still working
