@@ -15,7 +15,7 @@ To run only an individual group of tests
 python bin/develop.py test -k signbank.dictionary.tests.BasicCRUDTests
 ```
 
-To create a fresh small test database:
+To create a fresh small test database based on your current database:
 
 ```
 python repo/signbank/create_test_db.py
