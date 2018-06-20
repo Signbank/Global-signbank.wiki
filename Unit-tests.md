@@ -52,3 +52,9 @@ Checks whether you can add and remove videos.
 
 ### Gloss suggestion
 Checks whether the AJAX gloss suggestion helper functionality is still working
+
+### DetailViewRenders
+Makes sure that the detail view gives a 200 (possibly empty if you don't have the dataset permissions)
+
+### JavaScriptIsValid
+Verifies that a few characters combinations are not part of the Javascript
