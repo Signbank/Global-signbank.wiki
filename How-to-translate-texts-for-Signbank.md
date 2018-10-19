@@ -30,9 +30,9 @@ But you can also ask Wessel :)
 Regenerating the .po file
 -------------------------
 
-    cd /var/www/signbank/
-    source bin/activate
-    cd live/repo/
+    cd /var/www/signbank/live
+    source sb-env/bin/activate
+    cd repo/
     python bin/develop.py makemessages -l nl
 
 But you can also ask Wessel :)
