@@ -7,7 +7,7 @@ Signbanks translation files can be found in the Signbank repository, in
 
 The language identifier for Dutch is 'nl', making the full path on Applejack:
 
-    /scratch2/www/signbank/repo/conf/locale/nl/LC_MESSAGES/django.po
+    /var/www/signbank/live/repo/conf/locale/nl/LC_MESSAGES/django.po
 
 The file can also be edited on Github: https://github.com/Signbank/signbank/edit/master/conf/locale/nl/LC_MESSAGES/django.po
 
@@ -20,7 +20,7 @@ Making changes visible online
 ------------------------------
 Changes to the .po file won't be visible automatically; it needs to be compiled. This can be done with the commands:
 
-    cd /scratch2/www/signbank/
+    cd /var/www/signbank/
     source bin/activate
     cd repo/
     python bin/develop.py compilemessages -l nl
@@ -30,9 +30,9 @@ But you can also ask Wessel :)
 Regenerating the .po file
 -------------------------
 
-    cd /scratch2/www/signbank/
+    cd /var/www/signbank/
     source bin/activate
-    cd repo/
+    cd live/repo/
     python bin/develop.py makemessages -l nl
 
 But you can also ask Wessel :)
