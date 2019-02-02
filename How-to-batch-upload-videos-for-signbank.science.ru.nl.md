@@ -7,7 +7,7 @@ The easiest way to do this is probably [SFTP](http://ponyland.science.ru.nl/wiki
 * To use port 22 (the SSH-port, if that means anything to you).
 * That you need to be in the wwwsignbank user group to get access to /www/signbank/ . Feel free to ask [Wessel](http://ponyland.science.ru.nl/wiki:ponyland:admin) . 
 
-Base location to upload to: /scratch2/www/signbank/writable/import_videos
+Base location to upload to: /var/www/signbank/writable/import_videos
 
 Then:
 1. If necessary, create a folder with a name equal to the dataset name you want video to be added to.
