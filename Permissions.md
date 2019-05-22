@@ -14,7 +14,7 @@ Researchers see more options in the Signs menu, and have additional rights to pe
 Editors in addition have editing access to the datasets for which the _Can change_ object permission has been set, and can refresh the ECV for that dataset.
 
 ## Dataset Manager [for Global Signbank, not ASL Signbank]
-Dataset managers have the additional right to control which users have _View_ and _Change_ permissions for the dataset that is assigned to them. [Yet to be implemented, Feb 2018]
+Dataset managers have the additional right to control which users have _View_ and _Change_ permissions for the dataset that is assigned to them.
 
 ## Publisher
 Publishers have the additional right to edit page content (like for the home page).
