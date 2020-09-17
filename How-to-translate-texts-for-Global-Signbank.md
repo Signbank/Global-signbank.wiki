@@ -1,6 +1,6 @@
 Text in the Signbank interface is stored in different places and needs to be translated in different ways:
 * Text in the code can be translated as outlined below.
-* Text in pages can be translated in the Django admin (and also reached through the edit buttons on pages, visible to administrators)
+* Text in pages and for field values is stored in the database, and can be translated in the Django admin (and also reached through the edit buttons on pages, visible to administrators)
 * Some text is still hard-coded and not in the .po file below (like the menu item names?)
 * Anything else?
 
