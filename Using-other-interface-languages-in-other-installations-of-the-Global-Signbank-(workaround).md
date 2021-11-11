@@ -12,7 +12,7 @@ This lack of flexibility has lead to 2 problems:
 
 Obviously, the best solution to fix this situation would be to actually make interface languages configurable. One of our colleagues had indeed made a start with this, combining this refactor with another related refactor of field choices themselves. Unfortunately, this colleague has become temporarily unavailable, and since we do not have the capacity to replace him, this project is now on hold. 
 
-# Goal of this document: describing how to repurpose existing database columns
+# Goal: repurpose existing database columns
 
 As long as the big refactor leading to configurable interface languages is not available, we need a solution to be able to use other interface languages. There are two possible approaches:
 
@@ -34,5 +34,60 @@ The current hardcoded interface languages are English, Dutch and Chinese. Let's 
 
 # The process
 
+Currently, in several places in the code, a web request language code like 'nl' is linked to a database field like 'page.title_dutch'. We want to rewire this like so:
+
+Current situation
+
+```html
+{% if WEBSITE_LANGUAGE == "nl" %}
+    {{item.title_dutch}}
+{% elif WEBSITE_LANGUAGE == "zh-hans" %}
+    {{item.title_chinese}}
+{% else %}
+    {{item.title}}
+{% endif %}
+```
+
+Rewired situation
+
+```html
+{% if WEBSITE_LANGUAGE == "es" %}
+    {{item.title_dutch}}
+{% elif WEBSITE_LANGUAGE == "ca" %}
+    {{item.title_chinese}}
+{% else %}
+    {{item.title}}
+{% endif %}
+```
+
+Current situation
+
+```py
+    if request.LANGUAGE_CODE == 'nl':
+        f.title = mark_safe(f.title_dutch)
+        f.content = mark_safe(f.content_dutch)
+    elif request.LANGUAGE_CODE == 'zh-hans':
+        f.title = mark_safe(f.title_chinese)
+        f.content = mark_safe(f.content_chinese)
+    else:
+        f.title = mark_safe(f.title)
+        f.content = mark_safe(f.content)
+```
+
+Rewired situation
+
+```py
+    if request.LANGUAGE_CODE == 'es':
+        f.title = mark_safe(f.title_dutch)
+        f.content = mark_safe(f.content_dutch)
+    elif request.LANGUAGE_CODE == 'ca':
+        f.title = mark_safe(f.title_chinese)
+        f.content = mark_safe(f.content_chinese)
+    else:
+        f.title = mark_safe(f.title)
+        f.content = mark_safe(f.content)
+```
+
 # Keep in mind
 
+After changing the code, the Django process (which running in a screen session under the signbank user) needs restarting.
