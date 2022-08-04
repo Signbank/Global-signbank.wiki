@@ -12,48 +12,7 @@ Signbank differs in a few ways from typical Django projects:
 * Most of the important work is being done in the dictionary folder. This is where all signs and sign operations are defined.
 * For the layout, Bootstrap is used.
 * Various field choices (https://docs.djangoproject.com/en/1.8/ref/models/fields/#django.db.models.Field.choices) are not static, but dynamically read from a Django database, and editable in the Django admin. See https://github.com/Woseseltops/signbank/wiki/How-to-add-new-field-choices-to-Signbank .
-* We have one basic settings file, and then in the folder settings/server_specific a number of files with settings for specific installations. You can configure which one is used in the settings/server_specific/__init__.py file. You will need to create your own new file here by copying the empty template.
-
-Running it locally
-------------------
-
-To run things locally, you need to make sure you:
-* Adjust the settings in the settings folder
-  * Add your own ngt_local.py or asl_local.py
-     * Adjust the values for ROOT and BASE_DIR to reflect your local file system
-     * Set URL to '' (empty) to make sure Django serves on your localhost
-  * Change __init__.py to load your ngt_local.py or asl_local.py
-* Get the right versions:
-  * Python 3 (we are using 3.4, but will probably also work with later versions)
-  * django 1.11
-  * django-tagging 0.4.5
-  * django-reversion 2.0.8
-  * django-summernote 0.8.6
-  * django-bootstrap3 8.2.1
-  * djang-modeltranslation 12.1
-  * django-guardian 1.4.9
-
-
-In case you're using an older Signbank. Before the upgrade in #154, these were our versions:
-
-  * django 1.6.1
-  * django-tagging 0.3.4
-  * django-reversion 1.8.5
-  * django-summernote 0.5.15
-  * django-bootstrap3 4.11.0
-
-For more installation instruction, see also this installation report: https://github.com/Signbank/NGT-signbank/wiki/Installation-report:-RHEL7,-new-VM,-July-2017 . 
-
-Adjusting models
-----------------
-
-When creating a fork, chances are the first thing you'll change is the gloss model; every research community will have a different take on the description of signs. However, changing models with an existing database is not the easiest thing to do in Django, in particular in the older version of Django that Signbank is still using. These are the steps:
-
-1. Make a back-up of the database you will migrate
-2. Enter the Signbank virtuelenv `source /www/signbank/live/virtualenv/signbank/bin/activate`
-3. Do the migration `python bin/develop.py schemamigration dictionary --auto`
-
-This assumes you do have all migration files. If not, see https://github.com/Woseseltops/signbank/wiki/What-to-do-with-missing-migration-files .
+* We have one basic settings file, and then in the folder settings/server_specific a number of files with settings for specific installations. All of these settings files import from 'default.py' and then override the settings they need to be different. When run, Signbank looks for 'settings/server_specific/server_specific.py', so you either need to rename your own settings file this, or have a symlink with this name.
 
 Locales
 -------
@@ -63,11 +22,6 @@ Signbank uses the regular Django locale system. A few remarks:
 * Django does not seem to actually change the language when running Signbank locally with runserver. 
 
 Also see https://github.com/Woseseltops/signbank/wiki/How-to-translate-texts-for-Signbank .
-
-Apache and caching
-------------------
-
-Signbank is used and developed together with Apache. Apache caches all Python scripts and modules, and thus will not be aware of chances to the code until it is restarted. This is problematic, because on the machine where Signbank is running we do not have enough rights to restart Apache. The solution is to 'touch' the wsgi.py file, which updates its modification date, and this way apparently makes Apache realize it should reload all Python scripts and modules. We even made a view to do this: http://signbank.science.ru.nl/reload_signbank/
 
 Serving media files
 -------------------
