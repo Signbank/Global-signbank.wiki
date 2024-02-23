@@ -2,7 +2,7 @@
 
 1. `dictionary/package/`
 
-The returns a zipped archive of json files for a dataset:
+This url returns a zipped archive of json files for a dataset:
 * `glosses.json`
 * `image_urls.json`
 * `video_urls.json`
