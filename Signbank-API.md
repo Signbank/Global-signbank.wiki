@@ -15,7 +15,7 @@ The dataset ID is needed to provide the language based fields, Annotation, Lemma
 If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
 The fields are essentially those available in `Import CSV Update Glosses`
 
-3. `dictionary/get_fields_data/(?P<datasetid>.*)/(?P<glossid>.*)/`
+3. `dictionary/get_gloss_data/(?P<datasetid>.*)/(?P<glossid>.*)/`
 
 As above, but the gloss ID is also provided.
 This returns the non-empty fields for the available fields as described above.
