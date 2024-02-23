@@ -15,7 +15,7 @@ The url accepts the following arguments:
 
 2. `dictionary/info/`
 
-This url retrieves the names of available datasets.
+This url retrieves the names (acronyms) of available datasets.
 
 
 3. `dictionary/get_fields_data/<datasetid>/`
