@@ -20,6 +20,7 @@ This url retrieves the names (acronyms) of available datasets.
 
 3. `dictionary/get_fields_data/<datasetid>/`
 
+This url yields json.
 This has the dataset ID coded into the url. The url does not take parameters.
 If the user is logged in, the full set of fields for a gloss is provided.
 The dataset ID is needed to provide the language based fields, Annotation, Lemma, Senses, which are available for the translation languages of the dataset.
@@ -28,6 +29,7 @@ The fields are essentially those available in `Import CSV Update Glosses`
 
 4. `dictionary/get_gloss_data/<datasetid>/<glossid>/`
 
+This url yields json.
 As above, but the gloss ID is also provided.
 This returns the non-empty fields for the available fields as described above.
 Likewise, if the user is not logged in, or the requested gloss is not in the Web dictionary, the fewer fields are returned.
