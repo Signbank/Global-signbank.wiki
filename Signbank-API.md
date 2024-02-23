@@ -12,7 +12,7 @@ The returns a zipped archive of json files for a dataset:
 This has the dataset ID coded into the url. The url does not take parameters.
 If the user is logged in, the full set of fields for a gloss is provided.
 The dataset ID is needed to provide the language based fields, Annotation, Lemma, Senses, which are available for the translation languages of the dataset.
-If the user does not have access to the dataset, it defaults to NGT.
+If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
 The fields are essentially those available in `Import CSV Update Glosses`
 
 3. `dictionary/get_fields_data/(?P<datasetid>.*)/(?P<glossid>.*)/`
