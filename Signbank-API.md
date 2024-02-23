@@ -7,6 +7,12 @@ This url returns a zipped archive of json files for a dataset:
 * `image_urls.json`
 * `video_urls.json`
 
+The url accepts the following arguments:
+* `dataset_name`
+* `since_timestamp`
+* `small_videos`  (currently unavailable)
+
+
 2. `dictionary/get_fields_data/<datasetid>/`
 
 This has the dataset ID coded into the url. The url does not take parameters.
