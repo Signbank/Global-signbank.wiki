@@ -20,3 +20,8 @@ The fields are essentially those available in `Import CSV Update Glosses`
 As above, but the gloss ID is also provided.
 This returns the non-empty fields for the available fields as described above.
 Likewise, if the user is not logged in, or the requested gloss is not in the Web dictionary, the fewer fields are returned.
+
+
+**Updating data**
+
+(under construction)
