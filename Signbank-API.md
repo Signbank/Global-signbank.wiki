@@ -131,7 +131,7 @@ For a logged in user, this yields json:
 
 * `/dictionary/upload_zipped_videos_folder_json/5/?file=file:///path/to/zipfile.zip`
 
-This url uploads and unzips the file to the `imported_videos` folder
+This url uploads and unzips the file to the `import_videos` folder
 
 (not deployed yet)
 
