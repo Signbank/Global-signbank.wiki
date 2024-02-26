@@ -92,6 +92,37 @@ As above, but the gloss ID is also provided.
 This returns the non-empty fields for the available fields as described above.
 Likewise, if the user is not logged in, or the requested gloss is not in the Web dictionary, the fewer fields are returned.
 
+Example: 
+`/dictionary/get_gloss_data/5/4681/`
+
+
+Yields json:
+
+`{`
+  `"4681": {`
+    `"Lemma ID Gloss: Dutch": "OLIFANT",`
+    `"Annotation ID Gloss: Dutch": "OLIFANT",`
+    `"Annotation ID Gloss: English": "ELEPHANT",`
+    `"Senses: Dutch": {`
+      `"1": "olifant"`
+    `},`
+    `"Handedness": "1",`
+    `"Strong Hand": "C",`
+    `"Location": "Nose",`
+    `"In The Web Dictionary": "True",`
+    `"Is This A Proposed New Sign?": "False",`
+    `"Exclude From Ecv": "False",`
+    `"Relative Orientation: Movement": "Ulnar",`
+    `"Repeated Movement": "False",`
+    `"Alternating Movement": "False",`
+    `"Movement Shape": "Motivated shape",`
+    `"Movement Direction": "Downwards",`
+    `"Semantic Field": "Animal",`
+    `"Link": "http://localhost:8000//dictionary/gloss/4681"`
+  `}`
+`}`
+***
+
 
 
 **Updating data**
