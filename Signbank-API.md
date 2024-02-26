@@ -28,6 +28,56 @@ The dataset ID is needed to provide the language based fields, Annotation, Lemma
 If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
 The fields are essentially those available in `Import CSV Update Glosses`
 
+`{`
+  `"fields": [`
+    `"Lemma ID Gloss: Dutch",`
+    `"Lemma ID Gloss: English",`
+    `"Annotation ID Gloss: Dutch",`
+    `"Annotation ID Gloss: English",`
+    `"Senses: Dutch",`
+    `"Senses: English",`
+    `"Link",`
+    `"Video",`
+    `"Annotation Instructions",`
+    `"Word Class",`
+    `"Handedness",`
+    `"Strong Hand",`
+    `"Weak Hand",`
+    `"Handshape Change",`
+    `"Relation Between Articulators",`
+    `"Location",`
+    `"Relative Orientation: Movement",`
+    `"Relative Orientation: Location",`
+    `"Orientation Change",`
+    `"Contact Type",`
+    `"Movement Shape",`
+    `"Movement Direction",`
+    `"Virtual Object",`
+    `"Phonology Other",`
+    `"Mouth Gesture",`
+    `"Mouthing",`
+    `"Phonetic Variation",`
+    `"Repeated Movement",`
+    `"Alternating Movement",`
+    `"Strong Hand Letter",`
+    `"Strong Hand Number",`
+    `"Weak Hand Letter",`
+    `"Weak Hand Number",`
+    `"Weak Drop",`
+    `"Weak Prop",`
+    `"Semantic Field",`
+    `"Derivation History",`
+    `"Named Entity",`
+    `"Valence",`
+    `"Iconic Image",`
+    `"Concepticon Concept Set",`
+    `"In The Web Dictionary",`
+    `"Is This A Proposed New Sign?",`
+    `"Exclude From Ecv"`
+  `]`
+`}`
+
+
 4. `dictionary/get_gloss_data/<datasetid>/<glossid>/`
 
 This url yields json.
