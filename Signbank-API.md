@@ -8,8 +8,8 @@ This url returns a zipped archive of json files for a dataset:
 * `video_urls.json`
 
 The url accepts the following arguments:
-* `dataset_name`   (acronym)
-* `extended_fields`  (Boolean)
+* `dataset_name`
+* `extended_fields=true`
 * `since_timestamp`
 * `small_videos`  (currently unavailable)
 
