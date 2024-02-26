@@ -28,6 +28,9 @@ The dataset ID is needed to provide the language based fields, Annotation, Lemma
 If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
 The fields are essentially those available in `Import CSV Update Glosses`
 
+Example:
+`/dictionary/get_fields_data/5/`
+Yields json:
 `{`
   `"fields": [`
     `"Lemma ID Gloss: Dutch",`
