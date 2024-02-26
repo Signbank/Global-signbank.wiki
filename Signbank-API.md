@@ -11,7 +11,7 @@ The url accepts the following arguments:
 * `dataset_name=<acronym>`
 * `extended_fields=true`
 * `since_timestamp`
-* `small_videos`  (currently unavailable)
+* `small_videos`  (currently ignored)
 
 
 2. `dictionary/info/`
