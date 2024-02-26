@@ -31,7 +31,7 @@ The fields are essentially those available in `Import CSV Update Glosses`
 Example:
 `/dictionary/get_fields_data/5/`
 
-Yields json:
+For a logged in user, this yields json:
 
 `{`
   `"fields": [`
@@ -96,7 +96,7 @@ Example:
 `/dictionary/get_gloss_data/5/4681/`
 
 
-Yields json:
+For a logged in user, this yields json:
 
 `{`
   `"4681": {`
