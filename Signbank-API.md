@@ -39,4 +39,10 @@ Likewise, if the user is not logged in, or the requested gloss is not in the Web
 
 **Updating data**
 
+* `/dictionary/upload_zipped_videos_folder_json/5/?file=file:///path/to/zipfile.zip`
+
+This url uploads and unzips the file to the `imported_videos` folder
+
+(not deployed yet)
+
 (under construction)
