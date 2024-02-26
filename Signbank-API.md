@@ -29,7 +29,7 @@ If the user does not have access to the dataset, it defaults to NGT (dataset ID 
 The fields are essentially those available in `Import CSV Update Glosses`
 
 Example:
-`/dictionary/get_fields_data/5/`
+* `/dictionary/get_fields_data/5/`
 Yields json:
 `{`
   `"fields": [`
@@ -79,6 +79,8 @@ Yields json:
     `"Exclude From Ecv"`
   `]`
 `}`
+***
+
 
 
 4. `dictionary/get_gloss_data/<datasetid>/<glossid>/`
