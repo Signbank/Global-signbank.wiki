@@ -118,10 +118,12 @@ Yields json:
     `"Movement Shape": "Motivated shape",`
     `"Movement Direction": "Downwards",`
     `"Semantic Field": "Animal",`
-    `"Link": "http://localhost:8000//dictionary/gloss/4681"`
+    `"Link": "https://signbank.cls.ru.nl//dictionary/gloss/4681",`
+    `"Video": "https://signbank.cls.ru.nl//dictionary/protected_media/glossvideo/NGT/OL/OLIFANT-4681.mp4"`
   `}`
 `}`
 ***
+
 
 
 
