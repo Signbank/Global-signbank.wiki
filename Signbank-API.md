@@ -133,6 +133,10 @@ For a logged in user, this yields json:
 
 This url uploads and unzips the file to the `import_videos` folder
 
-(not deployed yet)
 
-(under construction)
+
+* `/dictionary/upload_videos_to_glosses/<datasetid>`
+
+This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
+Existing videos are saved in the backup system.
+
