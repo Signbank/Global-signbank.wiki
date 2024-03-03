@@ -10,7 +10,7 @@ This url returns a zipped archive of json files for a dataset:
 The url accepts the following arguments:
 * `dataset_name=<acronym>`
 * `extended_fields=true`
-* `since_timestamp`
+* `since_timestamp` (Unix epoch format, 1 january 2024 will be 1704067200)
 * `small_videos`  (currently ignored)
 
 
