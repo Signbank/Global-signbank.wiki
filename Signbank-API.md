@@ -129,7 +129,7 @@ For a logged in user, this yields json:
 
 **Updating data**
 
-For these commands, you must be in Group DatasetManager for the dataset.
+For the two zip archive import commands, you must be in Group `DatasetManager` for the dataset.
 
 * `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=file:///path/to/zipfile.zip`
 
