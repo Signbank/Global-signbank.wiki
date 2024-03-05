@@ -129,6 +129,8 @@ For a logged in user, this yields json:
 
 **Updating data**
 
+For these commands, you must be in Group DatasetManager for the dataset.
+
 * `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=file:///path/to/zipfile.zip`
 
 This url uploads and unzips the file to the `import_videos` folder.
