@@ -134,6 +134,7 @@ For the two zip archive import commands, you must be in Group `DatasetManager` f
 * `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=file:///path/to/zipfile.zip`
 
 This url uploads and unzips the file to the `import_videos` folder.
+The file path needs to include an IP address from the other computer.
 
 The zip file archive has the structure:
 `<dataset_acronym>/<language_code_3char>/<annotation_text>.mp4`
