@@ -131,12 +131,23 @@ For a logged in user, this yields json:
 
 * `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=file:///path/to/zipfile.zip`
 
-This url uploads and unzips the file to the `import_videos` folder
+This url uploads and unzips the file to the `import_videos` folder.
 
+The zip file archive has the structure:
+`<dataset_acronym>/<language_code_3char>/<annotation_text>.mp4`
 
+For dataset NGT, this looks like:
+`NGT/nld/OLIFANT.mp4`
+
+For an English language, this looks like:
+`ASL/eng/FINGERSPELLING.mp4`
+
+The videos need to be in mp4 format.
+
+It is recommended to use the English gloss annotation for languages with UTF-8 characters or symbols because of file naming and storage. For example, right-to-left languages flip the order of the extension to the left. Because Signbank is multilingual, not using English in these cases may not work as expected because all the files are stored in the same file system, albeit in separate folders.
 
 * `/dictionary/upload_videos_to_glosses/<datasetid>`
 
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
-Existing videos are saved in the backup system.
+If a video for the gloss already exists, it is overwritten.
 
