@@ -151,6 +151,23 @@ The videos need to be in mp4 format.
 
 It is recommended to use the English gloss annotation for languages with UTF-8 characters or symbols because of file naming and storage. For example, right-to-left languages flip the order of the extension to the left. Because Signbank is multilingual, not using English in these cases may not work as expected because all the files are stored in the same file system, albeit in separate folders.
 
+After the url command (with a fake last bit):
+
+`/dictionary/upload_zipped_videos_folder_json/1/?file=https://websites.of.clst.users/~susanodd/tst_videos.zip`
+
+The resulting json looks like this:
+
+`{`
+  `"filename": "tst_videos.zip",`
+  `"unzippedvideos": {`
+    `"nld": [`
+      `"STOMP-B.mp4",`
+      `"POMPOEN-A.mp4"`
+    `],`
+    `"eng": []`
+  `}`
+`}`
+
 * `/dictionary/upload_videos_to_glosses/<datasetid>`
 
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
