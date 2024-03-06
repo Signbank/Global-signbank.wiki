@@ -154,3 +154,30 @@ It is recommended to use the English gloss annotation for languages with UTF-8 c
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
 If a video for the gloss already exists, it is overwritten.
 
+For uploading to glosses for test dataset tstMH the resulting json looks like this:
+
+`{`
+  `"import_videos_status": [`
+    `{`
+      `"import_videos/tstMH/nld/STOMP-B.mp4": {`
+        `"gloss": "42090",`
+        `"videofile": "STOMP-B.mp4",`
+        `"Video": "https://signbank-dev.cls.ru.nl//dictionary/protected_media/glossvideo/tstMH/ST/STOMP-42090.mp4",`
+        `"status": "Success",`
+        `"errors": ""`
+      `}`
+    `},`
+    `{`
+      `"import_videos/tstMH/nld/POMPOEN-A.mp4": {`
+        `"gloss": "42087",`
+        `"videofile": "POMPOEN-A.mp4",`
+        `"Video": "https://signbank-dev.cls.ru.nl//dictionary/protected_media/glossvideo/tstMH/PO/POMPOEN-42087.mp4",`
+        `"status": "Success",`
+        `"errors": ""`
+      `}`
+    `}`
+  `]`
+`}`
+
+
+Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status.
