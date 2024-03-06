@@ -131,7 +131,7 @@ For a logged in user, this yields json:
 
 For the two zip archive import commands, you must be in Group `DatasetManager` for the dataset.
 
-* `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=file:///path/to/zipfile.zip`
+* `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
 
 This url uploads and unzips the file to the `import_videos` folder.
 The file path needs to include an IP address from the other computer.
