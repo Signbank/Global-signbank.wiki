@@ -126,6 +126,8 @@ For a logged in user, this yields json:
 
 
 
+***
+
 
 **Updating data**
 
@@ -155,6 +157,7 @@ This url imports the video files it finds for the dataset in the `import_videos`
 If a video for the gloss already exists, it is overwritten.
 
 For uploading to glosses for test dataset tstMH on the development server, the resulting json looks like this:
+
 `dictionary/upload_videos_to_glosses/1`
 
 `{`
@@ -182,3 +185,5 @@ For uploading to glosses for test dataset tstMH on the development server, the r
 
 
 Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status.
+After executing this command, the video files have been deleted from `import_videos`.
+
