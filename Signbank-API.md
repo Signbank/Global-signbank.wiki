@@ -154,7 +154,8 @@ It is recommended to use the English gloss annotation for languages with UTF-8 c
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
 If a video for the gloss already exists, it is overwritten.
 
-For uploading to glosses for test dataset tstMH the resulting json looks like this:
+For uploading to glosses for test dataset tstMH on the development server, the resulting json looks like this:
+`dictionary/upload_videos_to_glosses/1`
 
 `{`
   `"import_videos_status": [`
