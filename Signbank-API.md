@@ -150,18 +150,7 @@ Input:
 * `datasetid`: the dataset ID is required to provide the language based fields, Annotation, Lemma, Senses, which are available for the translation languages of the dataset. You must be in Group `DatasetManager` for the dataset. If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
 * `file`: The file path needs to include an IP address from the other computer.
 
-The zip file archive has the structure:
-`<dataset_acronym>/<language_code_3char>/<annotation_text>.mp4`
-
-For dataset NGT, this looks like:
-`NGT/nld/OLIFANT.mp4`
-
-For an English language, this looks like:
-`ASL/eng/FINGERSPELLING.mp4`
-
-The videos need to be in mp4 format.
-
-It is recommended to use the English gloss annotation for languages with UTF-8 characters or symbols because of file naming and storage. For example, right-to-left languages flip the order of the extension to the left. Because Signbank is multilingual, not using English in these cases may not work as expected because all the files are stored in the same file system, albeit in separate folders.
+The zip file archive has the structure `<dataset_acronym>/<language_code_3char>/<annotation_text>.mp4`. For dataset NGT, this looks like `NGT/nld/OLIFANT.mp4`, and for an English language, this looks like: `ASL/eng/FINGERSPELLING.mp4`. The videos need to be in mp4 format. It is recommended to use the English gloss annotation for languages with UTF-8 characters or symbols because of file naming and storage. For example, right-to-left languages flip the order of the extension to the left. Because Signbank is multilingual, not using English in these cases may not work as expected because all the files are stored in the same file system, albeit in separate folders.
 
 Example usage:
 
