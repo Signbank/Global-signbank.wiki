@@ -1,25 +1,44 @@
-**Read-only data retrieval**
+A. Read-only data retrieval
+===========================
 
-1. `dictionary/package/`
+### `dictionary/package/`
 
-This url returns a zipped archive of json files for a dataset:
-* `glosses.json`
-* `image_urls.json`
-* `video_urls.json`
+This returns a zipfile of images and videos, to be used in sign language software (originally designed to be used with video annotation software ELAN).
 
-The url accepts the following arguments:
+Example usage:
+` [todo] `
+
+Input
 * `dataset_name=<acronym>`
 * `extended_fields=true`
 * `since_timestamp` (Unix epoch format, 1 january 2024 will be 1704067200)
 * `small_videos`  (currently ignored)
 
+Output: a downloadable zip, containing:
+* `glosses.json`
+* `image_urls.json`
+* `video_urls.json`
 
-2. `dictionary/info/`
+---
 
-This url yields json. This url retrieves the names (acronyms) of available datasets.
+### `dictionary/info/`
 
+[todo: description] This url yields json. This url retrieves the names (acronyms) of available datasets.
 
-3. `dictionary/get_fields_data/<datasetid>/`
+Example usage `[todo]`
+
+Input
+* [todo]
+
+Output:
+* [todo]
+
+Example output:
+``[todo]``
+
+---
+
+### `dictionary/get_fields_data/<datasetid>/`
 
 This url yields json.
 This has the dataset ID coded into the url. The url does not take parameters.
@@ -82,23 +101,22 @@ For a logged in user, this yields json:
   `]`
 `}`
 
+---
 
+### `dictionary/get_gloss_data/<datasetid>/<glossid>/`
 
+This gives you detailed information on particular gloss.
 
-4. `dictionary/get_gloss_data/<datasetid>/<glossid>/`
+Example usage: `/dictionary/get_gloss_data/5/4681/`
 
 This url yields json.
 As above, but the gloss ID is also provided.
 This returns the non-empty fields for the available fields as described above.
 Likewise, if the user is not logged in, or the requested gloss is not in the Web dictionary, the fewer fields are returned.
 
-Example: 
-`/dictionary/get_gloss_data/5/4681/`
+Example output: 
 
-
-For a logged in user, this yields json:
-
-`{`
+``{`
   `"4681": {`
     `"Lemma ID Gloss: Dutch": "OLIFANT",`
     `"Annotation ID Gloss: Dutch": "OLIFANT",`
@@ -122,14 +140,10 @@ For a logged in user, this yields json:
     `"Video": "https://signbank.cls.ru.nl//dictionary/protected_media/glossvideo/NGT/OL/OLIFANT-4681.mp4"`
   `}`
 `}`
-***
 
 
-
-***
-
-
-**Updating data**
+B. Updating data
+================
 
 For the two zip archive import commands, you must be in Group `DatasetManager` for the dataset.
 
