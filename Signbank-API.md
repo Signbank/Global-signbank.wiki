@@ -142,12 +142,13 @@ Example output:
 B. Updating data
 ================
 
-For the two zip archive import commands, you must be in Group `DatasetManager` for the dataset.
+### `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
 
-* `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
+This url uploads and unzips the file to the `import_videos` folder. 
 
-This url uploads and unzips the file to the `import_videos` folder.
-The file path needs to include an IP address from the other computer.
+Input:
+* `datasetid`: the dataset ID is required to provide the language based fields, Annotation, Lemma, Senses, which are available for the translation languages of the dataset. You must be in Group `DatasetManager` for the dataset. If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
+* `file`: The file path needs to include an IP address from the other computer.
 
 The zip file archive has the structure:
 `<dataset_acronym>/<language_code_3char>/<annotation_text>.mp4`
@@ -162,56 +163,63 @@ The videos need to be in mp4 format.
 
 It is recommended to use the English gloss annotation for languages with UTF-8 characters or symbols because of file naming and storage. For example, right-to-left languages flip the order of the extension to the left. Because Signbank is multilingual, not using English in these cases may not work as expected because all the files are stored in the same file system, albeit in separate folders.
 
-After the url command (with a fake last bit):
+Example usage:
 
 `/dictionary/upload_zipped_videos_folder_json/1/?file=https://websites.of.clst.users/~susanodd/tst_videos.zip`
 
-The resulting json looks like this:
+Example output:
 
-`{`
-  `"filename": "tst_videos.zip",`
-  `"unzippedvideos": {`
-    `"nld": [`
-      `"STOMP-B.mp4",`
-      `"POMPOEN-A.mp4"`
-    `],`
-    `"eng": []`
-  `}`
-`}`
+```json
+{
+  "filename": "tst_videos.zip",
+  "unzippedvideos": {
+    "nld": [
+      "STOMP-B.mp4",
+      "POMPOEN-A.mp4"
+    ],
+    "eng": []
+  }
+}
+```
 
-* `/dictionary/upload_videos_to_glosses/<datasetid>`
+---
+
+### `/dictionary/upload_videos_to_glosses/<datasetid>`
 
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
 If a video for the gloss already exists, it is overwritten.
 
-For uploading to glosses for test dataset tstMH on the development server, the resulting json looks like this:
+Input: 
+* `datasetid`: You must be in Group `DatasetManager` for the dataset.
 
-`dictionary/upload_videos_to_glosses/1`
+Example usage: `dictionary/upload_videos_to_glosses/1`
 
-`{`
-  `"import_videos_status": [`
-    `{`
-      `"import_videos/tstMH/nld/STOMP-B.mp4": {`
-        `"gloss": "42090",`
-        `"videofile": "STOMP-B.mp4",`
-        `"Video": "https://signbank-dev.cls.ru.nl//dictionary/protected_media/glossvideo/tstMH/ST/STOMP-42090.mp4",`
-        `"status": "Success",`
-        `"errors": ""`
-      `}`
-    `},`
-    `{`
-      `"import_videos/tstMH/nld/POMPOEN-A.mp4": {`
-        `"gloss": "42087",`
-        `"videofile": "POMPOEN-A.mp4",`
-        `"Video": "https://signbank-dev.cls.ru.nl//dictionary/protected_media/glossvideo/tstMH/PO/POMPOEN-42087.mp4",`
-        `"status": "Success",`
-        `"errors": ""`
-      `}`
-    `}`
-  `]`
-`}`
+Example output:
+```json
+{
+  "import_videos_status": [
+    {
+      "import_videos/tstMH/nld/STOMP-B.mp4": {
+        "gloss": "42090",
+        "videofile": "STOMP-B.mp4",
+        "Video": "https://signbank-dev.cls.ru.nl//dictionary/protected_media/glossvideo/tstMH/ST/STOMP-42090.mp4",
+        "status": "Success",
+        "errors": ""
+      }
+    },
+    {
+      "import_videos/tstMH/nld/POMPOEN-A.mp4": {
+        "gloss": "42087",
+        "videofile": "POMPOEN-A.mp4",
+        "Video": "https://signbank-dev.cls.ru.nl//dictionary/protected_media/glossvideo/tstMH/PO/POMPOEN-42087.mp4",
+        "status": "Success",
+        "errors": ""
+      }
+    }
+  ]
+}
+```
 
 
-Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status.
-After executing this command, the video files have been deleted from `import_videos`.
+Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status. After executing this command, the video files have been deleted from `import_videos`.
 
