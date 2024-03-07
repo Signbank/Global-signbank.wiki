@@ -40,106 +40,103 @@ Example output:
 
 ### `dictionary/get_fields_data/<datasetid>/`
 
-This url yields json.
-This has the dataset ID coded into the url. The url does not take parameters.
-If the user is logged in, the full set of fields for a gloss is provided.
-The dataset ID is needed to provide the language based fields, Annotation, Lemma, Senses, which are available for the translation languages of the dataset.
-If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
-The fields are essentially those available in `Import CSV Update Glosses`
+This provides the full sets of fields for a dataset. The fields are essentially those available in `Import CSV Update Glosses`
 
-Example:
+Input:
+* `datasetid`: the dataset ID is required to provide the language based fields, Annotation, Lemma, Senses, which are available for the translation languages of the dataset. If the user does not have access to the dataset, it defaults to NGT (dataset ID 5).
+
+Example usage:
 `/dictionary/get_fields_data/5/`
 
-For a logged in user, this yields json:
+Example output:
 
-`{`
-  `"fields": [`
-    `"Lemma ID Gloss: Dutch",`
-    `"Lemma ID Gloss: English",`
-    `"Annotation ID Gloss: Dutch",`
-    `"Annotation ID Gloss: English",`
-    `"Senses: Dutch",`
-    `"Senses: English",`
-    `"Link",`
-    `"Video",`
-    `"Annotation Instructions",`
-    `"Word Class",`
-    `"Handedness",`
-    `"Strong Hand",`
-    `"Weak Hand",`
-    `"Handshape Change",`
-    `"Relation Between Articulators",`
-    `"Location",`
-    `"Relative Orientation: Movement",`
-    `"Relative Orientation: Location",`
-    `"Orientation Change",`
-    `"Contact Type",`
-    `"Movement Shape",`
-    `"Movement Direction",`
-    `"Virtual Object",`
-    `"Phonology Other",`
-    `"Mouth Gesture",`
-    `"Mouthing",`
-    `"Phonetic Variation",`
-    `"Repeated Movement",`
-    `"Alternating Movement",`
-    `"Strong Hand Letter",`
-    `"Strong Hand Number",`
-    `"Weak Hand Letter",`
-    `"Weak Hand Number",`
-    `"Weak Drop",`
-    `"Weak Prop",`
-    `"Semantic Field",`
-    `"Derivation History",`
-    `"Named Entity",`
-    `"Valence",`
-    `"Iconic Image",`
-    `"Concepticon Concept Set",`
-    `"In The Web Dictionary",`
-    `"Is This A Proposed New Sign?",`
-    `"Exclude From Ecv"`
-  `]`
-`}`
+```json
+{
+  "fields": [
+    "Lemma ID Gloss: Dutch",
+    "Lemma ID Gloss: English",
+    "Annotation ID Gloss: Dutch",
+    "Annotation ID Gloss: English",
+    "Senses: Dutch",
+    "Senses: English",
+    "Link",
+    "Video",
+    "Annotation Instructions",
+    "Word Class",
+    "Handedness",
+    "Strong Hand",
+    "Weak Hand",
+    "Handshape Change",
+    "Relation Between Articulators",
+    "Location",
+    "Relative Orientation: Movement",
+    "Relative Orientation: Location",
+    "Orientation Change",
+    "Contact Type",
+    "Movement Shape",
+    "Movement Direction",
+    "Virtual Object",
+    "Phonology Other",
+    "Mouth Gesture",
+    "Mouthing",
+    "Phonetic Variation",
+    "Repeated Movement",
+    "Alternating Movement",
+    "Strong Hand Letter",
+    "Strong Hand Number",
+    "Weak Hand Letter",
+    "Weak Hand Number",
+    "Weak Drop",
+    "Weak Prop",
+    "Semantic Field",
+    "Derivation History",
+    "Named Entity",
+    "Valence",
+    "Iconic Image",
+    "Concepticon Concept Set",
+    "In The Web Dictionary",
+    "Is This A Proposed New Sign?",
+    "Exclude From Ecv"
+  ]
+}
+```
 
 ---
 
 ### `dictionary/get_gloss_data/<datasetid>/<glossid>/`
 
-This gives you detailed information on particular gloss.
+This gives you detailed information on particular gloss. It returns the non-empty fields for the available fields as described above. If the user is not logged in, or the requested gloss is not in the Web dictionary, fewer fields are returned.
 
 Example usage: `/dictionary/get_gloss_data/5/4681/`
 
-This url yields json.
-As above, but the gloss ID is also provided.
-This returns the non-empty fields for the available fields as described above.
-Likewise, if the user is not logged in, or the requested gloss is not in the Web dictionary, the fewer fields are returned.
-
 Example output: 
 
-``{`
-  `"4681": {`
-    `"Lemma ID Gloss: Dutch": "OLIFANT",`
-    `"Annotation ID Gloss: Dutch": "OLIFANT",`
-    `"Annotation ID Gloss: English": "ELEPHANT",`
-    `"Senses: Dutch": {`
-      `"1": "olifant"`
-    `},`
-    `"Handedness": "1",`
-    `"Strong Hand": "C",`
-    `"Location": "Nose",`
-    `"In The Web Dictionary": "True",`
-    `"Is This A Proposed New Sign?": "False",`
-    `"Exclude From Ecv": "False",`
-    `"Relative Orientation: Movement": "Ulnar",`
-    `"Repeated Movement": "False",`
-    `"Alternating Movement": "False",`
-    `"Movement Shape": "Motivated shape",`
-    `"Movement Direction": "Downwards",`
-    `"Semantic Field": "Animal",`
-    `"Link": "https://signbank.cls.ru.nl//dictionary/gloss/4681",`
-    `"Video": "https://signbank.cls.ru.nl//dictionary/protected_media/glossvideo/NGT/OL/OLIFANT-4681.mp4"`
-  `}`
-`}`
+```json
+{
+  "4681": {
+    "Lemma ID Gloss: Dutch": "OLIFANT",
+    "Annotation ID Gloss: Dutch": "OLIFANT",
+    "Annotation ID Gloss: English": "ELEPHANT",
+    "Senses: Dutch": {
+      "1": "olifant"
+    },
+    "Handedness": "1",
+    "Strong Hand": "C",
+    "Location": "Nose",
+    "In The Web Dictionary": "True",
+    "Is This A Proposed New Sign?": "False",
+    "Exclude From Ecv": "False",
+    "Relative Orientation: Movement": "Ulnar",
+    "Repeated Movement": "False",
+    "Alternating Movement": "False",
+    "Movement Shape": "Motivated shape",
+    "Movement Direction": "Downwards",
+    "Semantic Field": "Animal",
+    "Link": "https://signbank.cls.ru.nl//dictionary/gloss/4681",
+    "Video": "https://signbank.cls.ru.nl//dictionary/protected_media/glossvideo/NGT/OL/OLIFANT-4681.mp4"
+  }
+}
+```
 
 
 B. Updating data
