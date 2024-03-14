@@ -212,3 +212,23 @@ Example output:
 
 Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status. After executing this command, the video files have been deleted from `import_videos`.
 
+---
+
+### `/dictionary/api_create_gloss/<datasetid>`
+
+This url creates a new gloss in the dataset. It accepts a POST dictionary with keys the same as the header columns of Import CSV for creating glosses.
+
+Example usage within an ajax call: 
+`$.ajax({`
+  `url : url + "/dictionary/api_create_gloss/5",`
+  `type: 'POST',`
+  `data: { 'Dataset': 'NGT',`
+          `'Lemma ID Gloss (Dutch)': 'BLAUW',`
+          `'Lemma ID Gloss (English)': 'BLUE',`
+          `'Annotation ID Gloss (Dutch)': 'BLAUW',`
+          `'Annotation ID Gloss (English)': 'BLUE'`
+        `},`
+  `datatype: "json",`
+  `async: false,`
+  `success : show_creation_results`
+`});`
