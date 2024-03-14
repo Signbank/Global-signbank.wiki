@@ -219,7 +219,7 @@ Here, the keys are the import pathnames from the previous url (the ones in the i
 This url creates a new gloss in the dataset. It accepts a POST dictionary with keys the same as the header columns of Import CSV for creating glosses.
 
 Example usage within an ajax call: 
-```json
+```javascript
 `$.ajax({`
   `url : url + "/dictionary/api_create_gloss/5",`
   `type: 'POST',`
