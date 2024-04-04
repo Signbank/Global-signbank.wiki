@@ -112,6 +112,9 @@ This gives you detailed information on particular gloss. It returns the non-empt
 
 Example usage: `/dictionary/get_gloss_data/5/4681/`
 
+Based on the request, the LANGUAGE_CODE set to 'nl' or one of the other interface languages yields results in that language.
+Here it is shown for English ('en').
+
 Example output: 
 
 ```json
