@@ -48,6 +48,9 @@ Input:
 Example usage:
 `/dictionary/get_fields_data/5/`
 
+Based on the request, the LANGUAGE_CODE set to 'nl' or one of the other interface languages yields results in that language.
+Here it is shown for English ('en').
+
 Example output:
 
 ```json
