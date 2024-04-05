@@ -3,7 +3,7 @@ A. Read-only data retrieval
 
 ### `dictionary/package/`
 
-This returns a zipfile of images and videos, to be used in sign language software (originally designed to be used with video annotation software ELAN).
+This returns a zipfile of images and videos, to be used in sign language software (originally designed to be used with video annotation software ELAN). If you set the `since_timestamp` parameter, you will only get all glosses that have been created or updated after that particular second, so you don't have to download the whole collection each time you want an up to date set of Signbank videos. 
 
 Example usage:
 ` [todo] `
@@ -11,7 +11,7 @@ Example usage:
 Input
 * `dataset_name=<acronym>`
 * `extended_fields=true`
-* `since_timestamp` (Unix epoch format, 1 january 2024 will be 1704067200)
+* `since_timestamp`: optional (Unix epoch format, 1 january 2024 will be 1704067200). Limits the glosses to everything created or updated after this second.
 * `small_videos`  (currently ignored)
 
 Output: a downloadable zip, containing:
