@@ -219,50 +219,52 @@ Example output:
 Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status. After executing this command, the video files have been deleted from `import_videos`.
 
 ---
+Creating a Gloss Entry via the api_create_gloss Endpoint
+This guide demonstrates how to create a gloss entry in the Signbank database using the /dictionary/api_create_gloss/<datasetid> endpoint.
 
-### `/dictionary/api_create_gloss/<datasetid>`
+Data Preparation
+First, you need to set up your data dictionary. This dictionary should include all the necessary information about the gloss you wish to add:
+data = {
+    'Dataset': 'NGT',
+    'Lemma ID Gloss (Dutch)': 'glos',
+    'Lemma ID Gloss (English)': 'glos_engels',
+    'Annotation ID Gloss (Dutch)': 'glos',
+    'Annotation ID Gloss (English)': 'glos_engels',
+    'Senses (Dutch)': 'senses',
+    'Senses (English)': 'senses_engels',
+    'Handedness': 'Handeness',
+    'Strong Hand': 'strongHand',
+    'Weak Hand': 'weakHand',
+    'Handshape Change': 'handshapeChange',
+    'Relation Between Articulators': 'RelationArticulators',
+    'Location': 'handLocation',
+    'Relative Orientation: Movement': 'relativeOrienationMovement',
+    'Relative Orientation: Location': 'relativeOrienationLocation',
+    'Orientation Change': 'orientationChange',
+    'Contact Type': 'contactType',
+    'Movement Shape': 'MovementShape',
+    'Movement Direction': 'MovementDirection',
+    'Virtual Object': 'virtualObject',
+    'Phonology Other': 'phonologyOther',
+    'Mouth Gesture': 'mouthGesture',
+    'Mouthing': 'mouthing',
+    'Phonetic Variation': 'phoneticVariation',
+    'Repeated Movement': 'repeatedMovement',
+    'Alternating Movement': 'alternatingMovement',
+    'Semantic Field': 'semanticField',
+}
+Replace the placeholder values with the actual data relevant to the gloss you are creating.
 
-# Create Glos via api_create_glos
+Sending the POST Request
+With the data dictionary prepared, send a POST request to the specified endpoint. You'll need to include your session and CSRF token for authentication:
+import requests
 
-`data = {`
-    `'Dataset': 'NGT',`
-    `'Lemma ID Gloss (Dutch)': 'glos',`
-    `'Lemma ID Gloss (English)': 'glos_engels',`
-    `'Annotation ID Gloss (Dutch)': 'glos',`
-    `'Annotation ID Gloss (English)': 'glos_engels',`
-    `'Senses (Dutch)': 'senses',`
-    `'Senses (English)': 'senses_engels',`
-    `"Handedness": 'Handeness',`
-    `"Strong Hand": 'strongHand',`
-    `"Weak Hand": 'weakHand',`
-    `"Handshape Change": 'handshapeChange',`
-    `"Relation Between Articulators": 'RelationArticulators',`
-    `"Location": 'handLocation',`
-    `"Relative Orientation: Movement": 'relativeOrienationMovement',`
-    `"Relative Orientation: Location": 'relativeOrienationLocation',`
-    `"Orientation Change": 'orientationChange',`
-    `"Contact Type": 'contactType',`
-    `"Movement Shape": 'MovementShape',`
-    `"Movement Direction": 'MovementDirection',`
-    `"Virtual Object": 'virtualObject',`
-    `"Phonology Other": 'phonologyOther',`
-    `"Mouth Gesture": 'mouthGesture',`
-    `"Mouthing": 'mouthing',`
-    `"Phonetic Variation": 'phoneticVariation',`
-    `"Repeated Movement": 'repeatedMovement',`
-    `"Alternating Movement": 'alternatingMovement',`
-    `"Semantic Field": 'semanticField',`
-`}`
-`Replace placeholder values (like 'glos', 'glos_engels', etc.) with actual data for your gloss.`
+url = "https://signbank.cls.ru.nl/dictionary/api_create_gloss/5/"
+cookies = {
+    'cookie_notification': 'functional',
+    'cookies_consent': '-1',
+    'sessionid': 'your_session_id',
+    'csrftoken': 'your_csrf_token',
+}
 
-# Send POST Request with SessionID and CRSF Token
-
-`url = "https://signbank.cls.ru.nl/dictionary/api_create_gloss/5/"`
-`cookies = {`
-    `'cookie_notification': 'functional',`
-    `'cookies_consent': '-1',`
-    `'sessionid': 'your_session_id',`
-    `'csrftoken': 'your_csrf_token',`
-`}
-
-response = requests.post(url, cookies=cookies, data=data, verify=False)`
+response = requests.post(url, cookies=cookies, data=data, verify=False)  # It's recommended to handle SSL certificate verification properly in production
