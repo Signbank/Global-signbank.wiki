@@ -219,10 +219,10 @@ Example output:
 Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status. After executing this command, the video files have been deleted from `import_videos`.
 
 ---
-Creating a Gloss Entry via the api_create_gloss Endpoint
+# Creating a Gloss Entry via the api_create_gloss Endpoint
 This guide demonstrates how to create a gloss entry in the Signbank database using the /dictionary/api_create_gloss/<datasetid> endpoint.
 
-Data Preparation
+### Data Preparation
 First, you need to set up your data dictionary. This dictionary should include all the necessary information about the gloss you wish to add:
 ```
 data = {
@@ -256,15 +256,10 @@ data = {
 }
 ```
 
-Replace the placeholder values with the actual data relevant to the gloss you are creating.
-
-Sending the POST Request
+### Sending the POST Request
 With the data dictionary prepared, send a POST request to the specified endpoint. You'll need to include your session and CSRF token for authentication:
-import requests
 
 ```
-import requests
-
 url = "https://signbank.cls.ru.nl/dictionary/api_create_gloss/5/"
 cookies = {
     'cookie_notification': 'functional',
@@ -273,5 +268,5 @@ cookies = {
     'csrftoken': 'your_csrf_token',
 }
 
-response = requests.post(url, cookies=cookies, data=data, verify=False)  # It's recommended to handle SSL certificate verification properly in production
+response = requests.post(url, cookies=cookies, data=data)
 ```
