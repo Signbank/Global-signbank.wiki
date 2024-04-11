@@ -263,13 +263,15 @@ With the data dictionary prepared, send a POST request to the specified endpoint
 import requests
 
 ```
-url = "https://signbank.cls.ru.nl/dictionary/api_create_gloss/5/"`
-`cookies = {`
-    `'cookie_notification': 'functional',`
-    `'cookies_consent': '-1',`
-    `'sessionid': 'your_session_id',`
-    `'csrftoken': 'your_csrf_token',`
-`}
+import requests
+
+url = "https://signbank.cls.ru.nl/dictionary/api_create_gloss/5/"
+cookies = {
+    'cookie_notification': 'functional',
+    'cookies_consent': '-1',
+    'sessionid': 'your_session_id',
+    'csrftoken': 'your_csrf_token',
+}
 
 response = requests.post(url, cookies=cookies, data=data, verify=False)  # It's recommended to handle SSL certificate verification properly in production
 ```
