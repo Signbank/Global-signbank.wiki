@@ -224,6 +224,7 @@ This guide demonstrates how to create a gloss entry in the Signbank database usi
 
 Data Preparation
 First, you need to set up your data dictionary. This dictionary should include all the necessary information about the gloss you wish to add:
+```
 data = {
     'Dataset': 'NGT',
     'Lemma ID Gloss (Dutch)': 'glos',
@@ -253,6 +254,8 @@ data = {
     'Alternating Movement': 'alternatingMovement',
     'Semantic Field': 'semanticField',
 }
+```
+
 Replace the placeholder values with the actual data relevant to the gloss you are creating.
 
 Sending the POST Request
