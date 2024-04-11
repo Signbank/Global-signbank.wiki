@@ -222,20 +222,47 @@ Here, the keys are the import pathnames from the previous url (the ones in the i
 
 ### `/dictionary/api_create_gloss/<datasetid>`
 
-This url creates a new gloss in the dataset. It accepts a POST dictionary with keys the same as the header columns of Import CSV for creating glosses.
+# Create Glos via api_create_glos
 
-Example usage within an ajax call: 
-```javascript
-`$.ajax({`
-  `url : url + "/dictionary/api_create_gloss/5",`
-  `type: 'POST',`
-  `data: { 'Dataset': 'NGT',`
-          `'Lemma ID Gloss (Dutch)': 'BLAUW',`
-          `'Lemma ID Gloss (English)': 'BLUE',`
-          `'Annotation ID Gloss (Dutch)': 'BLAUW',`
-          `'Annotation ID Gloss (English)': 'BLUE'`
-        `},`
-  `datatype: "json",`
-  `async: false,`
-  `success : show_creation_results`
-`});`
+`data = {`
+    `'Dataset': 'NGT',`
+    `'Lemma ID Gloss (Dutch)': 'glos',`
+    `'Lemma ID Gloss (English)': 'glos_engels',`
+    `'Annotation ID Gloss (Dutch)': 'glos',`
+    `'Annotation ID Gloss (English)': 'glos_engels',`
+    `'Senses (Dutch)': 'senses',`
+    `'Senses (English)': 'senses_engels',`
+    `"Handedness": 'Handeness',`
+    `"Strong Hand": 'strongHand',`
+    `"Weak Hand": 'weakHand',`
+    `"Handshape Change": 'handshapeChange',`
+    `"Relation Between Articulators": 'RelationArticulators',`
+    `"Location": 'handLocation',`
+    `"Relative Orientation: Movement": 'relativeOrienationMovement',`
+    `"Relative Orientation: Location": 'relativeOrienationLocation',`
+    `"Orientation Change": 'orientationChange',`
+    `"Contact Type": 'contactType',`
+    `"Movement Shape": 'MovementShape',`
+    `"Movement Direction": 'MovementDirection',`
+    `"Virtual Object": 'virtualObject',`
+    `"Phonology Other": 'phonologyOther',`
+    `"Mouth Gesture": 'mouthGesture',`
+    `"Mouthing": 'mouthing',`
+    `"Phonetic Variation": 'phoneticVariation',`
+    `"Repeated Movement": 'repeatedMovement',`
+    `"Alternating Movement": 'alternatingMovement',`
+    `"Semantic Field": 'semanticField',`
+`}`
+`Replace placeholder values (like 'glos', 'glos_engels', etc.) with actual data for your gloss.`
+
+# Send POST Request with SessionID and CRSF Token
+
+`url = "https://signbank.cls.ru.nl/dictionary/api_create_gloss/5/"`
+`cookies = {`
+    `'cookie_notification': 'functional',`
+    `'cookies_consent': '-1',`
+    `'sessionid': 'your_session_id',`
+    `'csrftoken': 'your_csrf_token',`
+`}
+
+response = requests.post(url, cookies=cookies, data=data, verify=False)`
