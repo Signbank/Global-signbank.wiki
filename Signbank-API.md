@@ -277,9 +277,9 @@ The data should be stringified.
 
 ```javascript
      $.ajax({
-        url : 'https://signbank-dev.cls.ru.nl//dictionary/api_create_gloss/1/',
+        url : 'https://signbank-dev.cls.ru.nl//dictionary/api_create_gloss/<datasetid>/',
         type: 'POST',
-        headers: { 'Authorization': 'Bearer SignbankToken',
+        headers: { 'Authorization': 'Bearer <SignbankToken>',
                    'Content-Type': 'application/json' },
         data: json_data,
         dataType: "json",
