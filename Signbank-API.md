@@ -275,15 +275,15 @@ response = requests.post(url, cookies=cookies, data=data)
 
 The data should be stringified.
 
-```json
-     $.ajax({```
-        ```url : 'https://signbank-dev.cls.ru.nl//dictionary/api_create_gloss/<datasetid>/',```
-        ```type: 'POST',```
-        ```headers: { 'Authorization': 'Bearer <SignbankToken>',```
-                   ```'Content-Type': 'application/json' },```
-        ```data: json_data,```
-        ```dataType: "json",```
-        ```success : show_creation_results```
-     ```});
+```javascript
+     $.ajax({
+        url : 'https://signbank-dev.cls.ru.nl//dictionary/api_create_gloss/1/',
+        type: 'POST',
+        headers: { 'Authorization': 'Bearer SignbankToken',
+                   'Content-Type': 'application/json' },
+        data: json_data,
+        dataType: "json",
+        success : show_creation_results
+     });
 ```
 
