@@ -289,11 +289,11 @@ The data should be stringified.
 
 Here is an example of the JSON data:
 
-```json
-{"Dataset":"tstMH","Lemma ID Gloss (Dutch)":"ROOD-STAAN","Annotation ID Gloss (Dutch)":"ROOD-STAAN","Senses (Dutch)":"[['debit bij bankrekening']]","Lemma ID Gloss (English)":"IN-THE-RED","Annotation ID Gloss (English)":"IN-THE-RED","Senses (English)":"[['negative bank balance']]"}
+```javascript
+var data = {"Dataset":"tstMH","Lemma ID Gloss (Dutch)":"ROOD-STAAN","Annotation ID Gloss (Dutch)":"ROOD-STAAN","Senses (Dutch)":"[['debit bij bankrekening']]","Lemma ID Gloss (English)":"IN-THE-RED","Annotation ID Gloss (English)":"IN-THE-RED","Senses (English)":"[['negative bank balance']]"};
 ```
 
-Here is the above AJAX call for the test dataset with data set the JSON.stringify of the above data using your token:
+Here is the above AJAX call for the test dataset using your token:
 
 ```javascript
      $.ajax({
@@ -301,7 +301,7 @@ Here is the above AJAX call for the test dataset with data set the JSON.stringif
         type: 'POST',
         headers: { 'Authorization': 'Bearer XXXXXXXXXXXXXXXX',
                    'Content-Type': 'application/json' },
-        data: ...,
+        data: JSON.stringify(data),
         dataType: "json",
         success : show_creation_results
      });
