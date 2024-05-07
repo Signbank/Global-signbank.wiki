@@ -273,7 +273,7 @@ response = requests.post(url, cookies=cookies, data=data)
 
 ### Ajax call setup in javascript
 
-The data should be stringified.
+Here is the setup of an AJAX call on signbank-dev in javascript, where you fill in the dataset ID, your token, and the data:
 
 ```javascript
      $.ajax({
@@ -281,7 +281,7 @@ The data should be stringified.
         type: 'POST',
         headers: { 'Authorization': 'Bearer <SignbankToken>',
                    'Content-Type': 'application/json' },
-        data: json_data,
+        data: JSON.stringify(data),
         dataType: "json",
         success : show_creation_results
      });
