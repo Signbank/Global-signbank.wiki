@@ -289,8 +289,16 @@ The data should be stringified.
 
 Here is an example of the JSON data:
 
-```javascript
-var data = {"Dataset":"tstMH","Lemma ID Gloss (Dutch)":"ROOD-STAAN","Annotation ID Gloss (Dutch)":"ROOD-STAAN","Senses (Dutch)":"[['debit bij bankrekening']]","Lemma ID Gloss (English)":"IN-THE-RED","Annotation ID Gloss (English)":"IN-THE-RED","Senses (English)":"[['negative bank balance']]"};
+```
+var data = {
+"Dataset":"tstMH",
+"Lemma ID Gloss (Dutch)":"ROOD-STAAN",
+"Annotation ID Gloss (Dutch)":"ROOD-STAAN",
+"Senses (Dutch)":"[['debit bij bankrekening']]",
+"Lemma ID Gloss (English)":"IN-THE-RED",
+"Annotation ID Gloss (English)":"IN-THE-RED",
+"Senses (English)":"[['negative bank balance']]"
+};
 ```
 
 Here is the above AJAX call for the test dataset using your token:
