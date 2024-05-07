@@ -320,3 +320,16 @@ Here is the JSON output:
 ```json
 {"glossid":"47962","errors":[],"createstatus":"Success"}
 ```
+
+If we try to create the same gloss again, we get error messages:
+
+```json
+{"errors":[
+     "Lemma translation for Nederlands already exists.",
+     "Lemma translation for Engels already exists.",
+     "This annotation already exists for language Nederlands: ROOD-STAAN",
+     "This annotation already exists for language Engels: IN-THE-RED"
+    ],
+ "createstatus":"Failed",
+ "glossid":""}
+```
