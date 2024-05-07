@@ -287,17 +287,17 @@ The data should be stringified.
      });
 ```
 
-Here is an example of the JSON data:
+Here is an example of the JSON data, observe that the Senses are per language, as a list of lists:
 
 ```
 var data = {
-"Dataset":"tstMH",
-"Lemma ID Gloss (Dutch)":"ROOD-STAAN",
-"Annotation ID Gloss (Dutch)":"ROOD-STAAN",
-"Senses (Dutch)":"[['debit bij bankrekening']]",
-"Lemma ID Gloss (English)":"IN-THE-RED",
-"Annotation ID Gloss (English)":"IN-THE-RED",
-"Senses (English)":"[['negative bank balance']]"
+    "Dataset":"tstMH",
+    "Lemma ID Gloss (Dutch)":"ROOD-STAAN",
+    "Annotation ID Gloss (Dutch)":"ROOD-STAAN",
+    "Senses (Dutch)":"[['debit bij bankrekening']]",
+    "Lemma ID Gloss (English)":"IN-THE-RED",
+    "Annotation ID Gloss (English)":"IN-THE-RED",
+    "Senses (English)":"[['negative bank balance']]"
 };
 ```
 
