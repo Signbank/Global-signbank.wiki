@@ -162,8 +162,43 @@ The request body should contain
 
 ```
 data= {
-[fields todo]
-'senses': 
+   "Annotation Instructions": ,
+   "Word Class": ,
+   "Handedness": ,
+   "Strong Hand": ,
+   "Weak Hand": ,
+   "Handshape Change": ,
+   "Relation Between Articulators": ,
+   "Location": ,
+   "Contact Type": ,
+   "Movement Shape": ,
+   "Movement Direction": ,
+   "Repeated Movement": ,
+   "Alternating Movement": ,
+   "Relative Orientation: Movement": ,
+   "Relative Orientation: Location": ,
+   "Orientation Change": ,
+   "Virtual Object": ,
+   "Phonology Other": ,
+   "Mouth Gesture": ,
+   "Mouthing": ,
+   "Phonetic Variation": ,
+   "Strong Hand Letter": ,
+   "Strong Hand Number": ,
+   "Weak Hand Letter": ,
+   "Weak Hand Number": ,
+   "Weak Drop": ,
+   "Weak Prop": ,
+   "Semantic Field": ,
+   "Derivation History": ,
+   "Named Entity": ,
+   "Valence": ,
+   "Iconic Image": ,
+   "Concepticon Concept Set": ,
+   "In The Web Dictionary": ,
+   "Is This A Proposed New Sign?": ,
+   "Exclude From Ecv": ,
+   "senses": 
    '{
        "en": [["sense 1 word 1", "sense 1 word 2"],["sense 2 word 1"]], 
        "nl":[["sense 1 word 1"],["sense 2 word 1", "sense 2 word 1"]]
