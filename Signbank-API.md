@@ -152,7 +152,7 @@ B. Updating data
 
 Example usage:
 
-`/dictionary/api_update_gloss/[datasetid]/[glossid]`
+`https://signbank.cls.ru.nl/dictionary/api_update_gloss/[datasetid]/[glossid]`
 
 The request header should contain
 
