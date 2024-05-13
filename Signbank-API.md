@@ -207,7 +207,9 @@ data= {
 ```
 Between languages the number of senses given must be the same, but the number of words in a sense can differ
 
-### `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
+### Upload a zipped videos file
+
+1. `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
 
 This url uploads and unzips the file to the `import_videos` folder. 
 
@@ -238,8 +240,9 @@ Example output:
 
 ---
 
-### Upload videos for glosses 
-`/dictionary/upload_videos_to_glosses/<datasetid>`
+### Import the videos that are in the uploaded zip file
+
+2. `/dictionary/upload_videos_to_glosses/<datasetid>`
 
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
 If a video for the gloss already exists, it is overwritten.
