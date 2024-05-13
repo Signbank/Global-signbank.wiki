@@ -158,7 +158,7 @@ The request header should contain
 
 `'Authorization': 'Bearer [API key]'`
 
-The request body should contain
+The request body may contain (omit non-updated or empty fields):
 
 ```
 data= {
