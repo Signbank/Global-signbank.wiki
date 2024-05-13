@@ -238,7 +238,8 @@ Example output:
 
 ---
 
-### `/dictionary/upload_videos_to_glosses/<datasetid>`
+### Upload videos for glosses 
+`/dictionary/upload_videos_to_glosses/<datasetid>`
 
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
 If a video for the gloss already exists, it is overwritten.
