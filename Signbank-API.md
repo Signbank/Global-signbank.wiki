@@ -148,6 +148,30 @@ Example output:
 B. Updating data
 ================
 
+### Update a gloss
+
+Example usage:
+
+`/dictionary/api_update_gloss/[datasetid]/[glossid]`
+
+The request header should contain
+
+`'Authorization': 'Bearer [API key]'`
+
+The request body should contain
+
+```
+data= {
+[fields todo]
+'senses': 
+   '{
+       "en": [["sense 1 word 1", "sense 1 word 2"],["sense 2 word 1"]], 
+       "nl":[["sense 1 word 1"],["sense 2 word 1", "sense 2 word 1"]]
+    }'
+}
+```
+Between languages the number of senses given must be the same, but the number of words in a sense can differ
+
 ### `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
 
 This url uploads and unzips the file to the `import_videos` folder. 
