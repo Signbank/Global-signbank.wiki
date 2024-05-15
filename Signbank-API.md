@@ -343,7 +343,8 @@ Here is the setup of an AJAX call on signbank-dev in javascript, where you fill 
         url : 'https://signbank-dev.cls.ru.nl//dictionary/api_create_gloss/<datasetid>/',
         type: 'POST',
         headers: { 'Authorization': 'Bearer <SignbankToken>',
-                   'Content-Type': 'application/json' },
+                   'Content-Type': 'application/json',
+                   'Accept-Language': 'en' },
         data: JSON.stringify(data),
         dataType: "json",
         success : show_creation_results
@@ -371,7 +372,8 @@ Here is the above AJAX call for the test dataset using your token:
         url : 'https://signbank-dev.cls.ru.nl//dictionary/api_create_gloss/1/',
         type: 'POST',
         headers: { 'Authorization': 'Bearer XXXXXXXXXXXXXXXX',
-                   'Content-Type': 'application/json' },
+                   'Content-Type': 'application/json',
+                   'Accept-Language': 'en' },
         data: JSON.stringify(data),
         dataType: "json",
         success : show_creation_results
