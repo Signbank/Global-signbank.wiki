@@ -398,3 +398,49 @@ If we try to create the same gloss again, we get error messages:
  "createstatus":"Failed",
  "glossid":""}
 ```
+
+Here is an example of the JSON data for creating another gloss, this time in Dutch:
+
+```
+var data = {
+    "Dataset":"tstMH",
+    "Lemma-ID-Glos (Nederlands)":"ROZEMARIJN",
+    "Annotatie-ID-Glos (Nederlands)":"ROZEMARIJN",
+    "Lemma-ID-Glos (Engels)":"ROSEMARY",
+    "Annotatie-ID-Glos (Engels)":"ROSEMARY"
+};
+```
+
+Here is the above AJAX call for the test dataset using your token, setting the language to Dutch:
+
+```javascript
+     $.ajax({
+        url : 'https://signbank-dev.cls.ru.nl//dictionary/api_create_gloss/1/',
+        type: 'POST',
+        headers: { 'Authorization': 'Bearer XXXXXXXXXXXXXXXX',
+                   'Content-Type': 'application/json',
+                   'Accept-Language': 'nl' },
+        data: JSON.stringify(data),
+        dataType: "json",
+        success : show_creation_results
+     });
+```
+
+Here is the JSON output:
+
+```json
+{"glossid":"47963","errors":[],"createstatus":"Success"}
+```
+
+Once again, if we try to create the same gloss again, now we get error messages in Dutch:
+
+```json
+{"errors":[
+     "Lemma-ID-Glos (Nederlands) bestaat al.",
+     "Lemma-ID-Glos (Engels) bestaat al.",
+     "Annotatie-ID-Glos (Nederlands) bestaat al: ROZEMARIJN",
+     "Annotatie-ID-Glos (Engels) bestaat al: ROSEMARY"
+    ],
+ "createstatus":"Failed",
+ "glossid":""}
+```
