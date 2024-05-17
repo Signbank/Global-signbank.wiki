@@ -148,11 +148,7 @@ Example output:
 B. Updating data
 ================
 
-### Update a gloss
-
-Example usage:
-
-`https://signbank.cls.ru.nl/dictionary/api_update_gloss/[datasetid]/[glossid]`
+### `https://signbank.cls.ru.nl/dictionary/api_update_gloss/[datasetid]/[glossid]`
 
 The request header should contain
 
@@ -207,9 +203,9 @@ data= {
 ```
 Between languages the number of senses given must be the same, but the number of words in a sense can differ
 
-### Upload a zipped videos file
+---
 
-1. `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
+### `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
 
 This url uploads and unzips the file to the `import_videos` folder. 
 
@@ -240,9 +236,7 @@ Example output:
 
 ---
 
-### Import the videos that are in the uploaded zip file
-
-2. `/dictionary/upload_videos_to_glosses/<datasetid>`
+### `/dictionary/upload_videos_to_glosses/<datasetid>`
 
 This url imports the video files it finds for the dataset in the `import_videos` folder into the corresponding glosses.
 If a video for the gloss already exists, it is overwritten.
@@ -280,6 +274,3 @@ Example output:
 
 
 Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status. After executing this command, the video files have been deleted from `import_videos`.
-
----
-
