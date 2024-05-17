@@ -194,7 +194,7 @@ data= {
    "In The Web Dictionary": ,
    "Is This A Proposed New Sign?": ,
    "Exclude From Ecv": ,
-   "senses": 
+   "Senses": 
    '{
        "en": [["sense 1 word 1", "sense 1 word 2"],["sense 2 word 1"]], 
        "nl":[["sense 1 word 1"],["sense 2 word 1", "sense 2 word 1"]]
