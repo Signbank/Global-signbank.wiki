@@ -6,7 +6,7 @@ A. Read-only data retrieval
 This returns a zipfile of images and videos, to be used in sign language software (originally designed to be used with video annotation software ELAN). If you set the `since_timestamp` parameter, you will only get all glosses that have been created or updated after that particular second, so you don't have to download the whole collection each time you want an up to date set of Signbank videos. 
 
 Example usage:
-` [todo] `
+`dictionary/package/?&dataset_name=NGT&extended_fields=true`
 
 Input
 * `dataset_name=<acronym>`
@@ -23,7 +23,7 @@ Output: a downloadable zip, containing:
 
 ### `dictionary/info/`
 
-[todo: description] This url yields json. This url retrieves the names (acronyms) of available datasets.
+This url yields json. This url retrieves the names (acronyms) of available datasets.
 
 Example usage
 `/dictionary/info/`
