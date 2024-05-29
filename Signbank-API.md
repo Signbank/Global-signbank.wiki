@@ -154,6 +154,20 @@ The request header should contain
 
 `'Authorization': 'Bearer [API key]'`
 
+```
+data = {
+    'Dataset': 'NGT',
+    'Lemma ID Gloss (Dutch)': 'glos',
+    'Lemma ID Gloss (English)': 'glos_engels',
+    'Annotation ID Gloss (Dutch)': 'glos',
+    'Annotation ID Gloss (English)': 'glos_engels',
+    'Senses (Dutch)': [["sense 1 word 1", "sense 1 word 2"],["sense 2 word 1"]],
+    'Senses (English)': [["sense 1 word 1", "sense 1 word 2"],["sense 2 word 1"]]
+}
+```
+
+The Dataset, Lemma, and Annotation fields are required. The Senses fields are optional. Between languages the number of senses given must be the same, but the number of words in a sense can differ.
+
 
 C. Updating data
 ================
