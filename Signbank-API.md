@@ -145,7 +145,17 @@ Example output:
 ```
 
 
-B. Updating data
+B. Creating data
+================
+
+### `https://signbank.cls.ru.nl/dictionary/api_create_gloss/[datasetid]`
+
+The request header should contain
+
+`'Authorization': 'Bearer [API key]'`
+
+
+C. Updating data
 ================
 
 ### `https://signbank.cls.ru.nl/dictionary/api_update_gloss/[datasetid]/[glossid]`
