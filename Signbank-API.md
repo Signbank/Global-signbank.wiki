@@ -154,6 +154,8 @@ The request header should contain
 
 `'Authorization': 'Bearer [API key]'`
 
+The request body contains:
+
 ```
 data = {
     'Dataset': 'NGT',
