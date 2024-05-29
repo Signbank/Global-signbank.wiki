@@ -26,10 +26,13 @@ Output: a downloadable zip, containing:
 [todo: description] This url yields json. This url retrieves the names (acronyms) of available datasets.
 
 Example usage
-`https://signbank.cls.ru.nl/dictionary/info/`
+`/dictionary/info/`
 
 Example output:
-``["NGT", "tstMH", "Kata Kolok", "NTS", "CSL_Shanghai", "VGT", "BISINDO", "LSFB", "NGT-ns", "IS_Whynot", "LaSiMa", "ASL", "EmblemsNL", "TSL", "JSL", "KSL", "ZEI", "ISL", "IS_WFD1959", "IS_WFD1971", "IS_WFD1975", "IS_WFD1979", "IS_WFD2007", "IS_2021", "BaliHS", "LSC", "CARICOM", "DRS", "KS", "Oefen"]``
+
+```json
+["NGT", "tstMH", "Kata Kolok", "NTS", "CSL_Shanghai", "VGT", "BISINDO", "LSFB", "NGT-ns", "IS_Whynot", "LaSiMa", "ASL", "EmblemsNL", "TSL", "JSL", "KSL", "ZEI", "ISL", "IS_WFD1959", "IS_WFD1971", "IS_WFD1975", "IS_WFD1979", "IS_WFD2007", "IS_2021", "BaliHS", "LSC", "CARICOM", "DRS", "KS", "Oefen"]
+```
 
 ---
 
