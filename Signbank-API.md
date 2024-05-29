@@ -184,7 +184,10 @@ The request body may contain (omit non-updated or empty fields):
 
 ```
 data= {
-   "Annotation Instructions": ,
+   "Lemma ID Gloss (Dutch)": ,
+   "Lemma ID Gloss (English)": ,
+   "Annotation ID Gloss (Dutch)": ,
+   "Annotation ID Gloss (English)": ,
    "Word Class": ,
    "Handedness": ,
    "Strong Hand": ,
