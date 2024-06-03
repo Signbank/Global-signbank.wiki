@@ -237,7 +237,7 @@ Between languages the number of senses given must be the same, but the number of
 
 ---
 
-### `/dictionary/api_update_gloss_morphology/[datasetid]/[glossid]/`
+### `https://signbank.cls.ru.nl/dictionary/api_update_gloss_morphology/[datasetid]/[glossid]/`
 
 This url updates the morphology fields
 
