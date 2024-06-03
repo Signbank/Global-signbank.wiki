@@ -237,6 +237,28 @@ Between languages the number of senses given must be the same, but the number of
 
 ---
 
+### `/dictionary/api_update_gloss_morphology/[datasetid]/[glossid]/`
+
+This url updates the morphology fields
+
+The request header should contain
+
+`'Authorization': 'Bearer [API key]'`
+
+The request body contains:
+
+```
+data = {
+    'Sequential Morphology': 'GLOSS1 + GLOSS2 + GLOSS3',
+    'Simultaneous Morphology': 'MORPHEME1:meaning1, MORPHEME2:meaning2',
+    'Blend Morphology': 'GLOSS1:role2, GLOSS2:role2'
+}
+```
+
+The values are strings. The separators should be as above: '` + `' and '`, `' with spaces as shown. Simultaneous morphology requires morphemes. 
+
+---
+
 ### `/dictionary/upload_zipped_videos_folder_json/<datasetid>/?file=https://<domainip>/~<username>/path/to/zipfile.zip`
 
 This url uploads and unzips the file to the `import_videos` folder. 
