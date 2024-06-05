@@ -63,6 +63,7 @@ Example output:
     "Link",
     "Video",
     "Tags",
+    "Notes",
     "Affiliation",
     "Sequential Morphology",
     "Simultaneous Morphology",
