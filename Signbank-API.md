@@ -175,6 +175,26 @@ The request body contains:
 The Dataset, Lemma, and Annotation fields are required. The Senses fields are optional. Between languages the number of senses given must be the same, but the number of words in a sense can differ.
 
 
+
+### POST `https://signbank-test.cls.ru.nl/dictionary/api_create_gloss_nmevideo/[datasetid]/[glossid]`
+
+Where `datasetid` is numeric id of the dataset (not the acronym). Creates an NME Video for the gloss. The request header should contain
+
+`'Authorization': 'Bearer [API key]'`
+
+The request body contains:
+
+```
+{
+    'Index': <order-to-display>,
+    'Description (Dutch)': 'beschrijving nederlands',
+    'Description (English)': 'description english',
+    'File': <base64-coded-file>
+}
+```
+
+The above data is passed JSON.stringify
+
 C. Updating data
 ================
 
