@@ -258,7 +258,7 @@ Between languages the number of senses given must be the same, but the number of
 
 ---
 
-### POST `https://signbank.cls.ru.nl/dictionary/api_update_gloss_morphology/[datasetid]/[glossid]/`
+### POST `/dictionary/api_update_gloss_morphology/<datasetid>/<glossid>/`
 
 This url updates the morphology fields
 
@@ -290,6 +290,8 @@ data = {
     'Index': '<display number in sequence>'
 }
 ```
+
+To replace the video, delete the video using `api_delete_gloss_nmevideo` and then create a new NME video using `api_create_gloss_nmevideo`.
 
 ---
 
