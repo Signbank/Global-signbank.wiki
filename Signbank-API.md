@@ -176,7 +176,7 @@ The Dataset, Lemma, and Annotation fields are required. The Senses fields are op
 
 
 
-### POST `/dictionary/api_create_gloss_nmevideo/<datasetid>/<glossid>`
+### POST `/dictionary/api_create_gloss_nmevideo/<datasetid>/<glossid>/`
 
 Where `datasetid` is numeric id of the dataset (not the acronym). Creates an NME Video for the gloss. The request header should contain
 
@@ -198,7 +198,7 @@ The above data is passed JSON.stringify
 C. Updating data
 ================
 
-### POST `/dictionary/api_update_gloss/<datasetid>/<glossid>`
+### POST `/dictionary/api_update_gloss/<datasetid>/<glossid>/`
 
 The request header should contain
 
@@ -277,6 +277,19 @@ data = {
 ```
 
 The values are strings. The separators should be as above: '` + `' and '`, `' with spaces as shown. Simultaneous morphology requires morphemes. 
+
+---
+### POST `/dictionary/api_update_gloss_nmevideo/<datasetid>/<glossid>/<videoid>/`
+
+The request body contains:
+
+```
+data = {
+    'Description (English)': 'description english',
+    'Description (Dutch)': 'beschrijving nederlands',
+    'Index': '<display number in sequence>'
+}
+```
 
 ---
 
