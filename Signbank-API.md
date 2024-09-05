@@ -363,3 +363,8 @@ The data should include:
 { "confirmed": "True" }
 ```
 
+
+### POST `/dictionary/api_delete_gloss_nmevideo/[datasetid]/[glossid]/[videoid]/`
+
+The videoid is available in the json-package for NME videos.
+
