@@ -176,7 +176,7 @@ The Dataset, Lemma, and Annotation fields are required. The Senses fields are op
 
 
 
-### POST `https://signbank-test.cls.ru.nl/dictionary/api_create_gloss_nmevideo/[datasetid]/[glossid]`
+### POST `/dictionary/api_create_gloss_nmevideo/[datasetid]/[glossid]`
 
 Where `datasetid` is numeric id of the dataset (not the acronym). Creates an NME Video for the gloss. The request header should contain
 
@@ -198,7 +198,7 @@ The above data is passed JSON.stringify
 C. Updating data
 ================
 
-### POST `https://signbank.cls.ru.nl/dictionary/api_update_gloss/[datasetid]/[glossid]`
+### POST `/dictionary/api_update_gloss/[datasetid]/[glossid]`
 
 The request header should contain
 
@@ -353,13 +353,13 @@ Here, the keys are the import pathnames from the previous url (the ones in the i
 D. Deleting and restoring data
 ================
 
-### POST `https://signbank.cls.ru.nl/dictionary/api_delete_gloss/[datasetid]/[glossid]/`
+### POST `/dictionary/api_delete_gloss/[datasetid]/[glossid]/`
 
-### POST `https://signbank.cls.ru.nl/dictionary/api_restore_gloss/[datasetid]/[glossid]/`
+### POST `/dictionary/api_restore_gloss/[datasetid]/[glossid]/`
 
-The json data should include:
+The data should include:
 
-```json
-{ 'confirmed': 'True' }
+```
+{ "confirmed": "True" }
 ```
 
