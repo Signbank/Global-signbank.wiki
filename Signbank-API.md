@@ -349,3 +349,17 @@ Example output:
 
 
 Here, the keys are the import pathnames from the previous url (the ones in the import_videos folder that were unzipped), plus details of the result, gloss ID, filename, link to new video, status. After executing this command, the video files have been deleted from `import_videos`.
+
+D. Deleting and restoring data
+================
+
+### POST `https://signbank.cls.ru.nl/dictionary/api_delete_gloss/[datasetid]/[glossid]/`
+
+### POST `https://signbank.cls.ru.nl/dictionary/api_restore_gloss/[datasetid]/[glossid]/`
+
+The json data should include:
+
+```json
+{ 'confirmed': 'True' }
+```
+
