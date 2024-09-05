@@ -1,3 +1,5 @@
+# Information below is deprecated and will be removed later, see https://signbank.github.io/Global-signbank/
+
 A. Read-only data retrieval
 ===========================
 
