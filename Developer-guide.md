@@ -21,6 +21,8 @@ A quick overview of what Ansible does:
 * Sets up uwsgi (link between Apache and Signbank)
 * Sets up rc.local so everything starts automatically
 
+Whether you use Ansible or not, Signbank requires an existing database in the correct format to function correctly, and will not generate an emtpy one when you start the application. 
+
 To serve static media (videos and images) only to users that are logged in, we use X-sendfile. If you cannot use Ansible to install it, use these commands:
 
     https://raw.githubusercontent.com/nmaier/mod_xsendfile/master/mod_xsendfile.c
@@ -46,6 +48,8 @@ This is what you need to know if you start working on Signbank:
 * The main 'Django app' is called `dictionary`.
 * There is no `manage.py` file in the bin folder. Instead, we use `develop.py`.
 * We have one basic settings file, and then in the folder `settings/server_specific` a number of files with settings for specific installations. All of these settings files import from `default.py` and then override the settings they need to be different. When run, Signbank looks for `settings/server_specific/server_specific.py`, so you either need to rename your own settings file this, or have a symlink with this name.
+* On top of standard Linux permissions and the Django system with permissions and user groups, Signbank uses a third permission system to control who has access to which dataset, based on Django guardian. Signbank users can have read or write access to a dataset. 
+* Be aware that the term 'language' is highly ambiguous within Signbank: it can refer to a sign language, the language used in the interface AND to 'translation language', ie for which spoken language a translation of a gloss is available. The translation languages are defined per dataset.
 * If logged in, the user preference is saved in the user profile. For example, if a user picks Dutch while logged in, and then logs in on another machine that is using English, Signbank will automatically switch to Dutch. 
 * To serve static media (videos and images) only to users that are logged in, we use X-sendfile. At the Django side, we use the so-called `protected_media` view which can found under the dictionary views.
 
