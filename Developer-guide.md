@@ -1,10 +1,30 @@
-This is the developer guide for the Dutch fork of Signbank. It was forked from the original version for Australian sign language, developed by Steve Cassidy on Bitbucket. Because other sign language researchers might be interested in making their own fork, either based on our version or on some other, we've created this overview of things that might be handy to know for new Signbank developers. We will assume that you are using an up-to-date fork of the Dutch version, but a lot of stuff here will carry over to other versions.
+Tech stack
+----------
+* Django
+* Bootstrap for layout
+* Custom Javascript (not that much)
+* SwaggerUI for [the API documentation](https://signbank.github.io/Global-signbank/)
+* We use Apache and UWSGI as webserver (but other webservers that work with Django are also okay)
 
-Getting started
----------------
+Installation
+------------
+Being easy to install was never a main goal when designing Signbank; we have automated the whole installation process with Ansible. [You can find all necessary Ansible playbooks here](https://gitlab.science.ru.nl/tsg-humlab/signbank-ansible), but even if you cannot use Ansible we recommend taking a look because it nicely outlines all the steps that need to be taken.
 
-### With Django
-If you know Python, but are new to Django, we highly encourage you to go through the Django tutorial https://docs.djangoproject.com/en/1.8/intro/tutorial01/ . It's really well written, you'll love it.
+A quick overview of what Ansible does:
+* Requires software packages imagemagick, ffmpeg and postfix
+* To be able to serve videos and images, but only to logged in users, we use Xsendfile. See 'technical peculiarities' for more details.
+* To use the correct settings file, there needs to be 
+
+[[TODO]]
+
+Repository history and relations to other version of Signbank
+-------------------------------------------------------------
+This version of Signbank, called 'Global Signbank' was forked from the original version for Australian sign language, developed by Steve Cassidy on Bitbucket. It once started as the 'NGT Signbank', for the Dutch Signbank, but since then has been extended to be able to store multiple independent sign languages, mostly using grants secured by sign language researcher Onno Crasborn. Since Onno has left academia in 2023, the Global Signbank is maintained by the University of Amsterdam. At the time of writing, it is unclear whether there will be funding for the Global Signbank after 2024.
+
+There are various other Signbanks, some of which are also forks of the original Australian version, some of which are forks of our code base. The ASL Signbank (https://aslsignbank.haskins.yale.edu/) uses the same code base as the Global Signbank, but runs on another server and uses another configuration.
+
+Technical peculiarities
+------------------------
 
 ### With Signbank
 Signbank differs in a few ways from typical Django projects:
