@@ -25,7 +25,7 @@ where 'NGT' is the name of a dataset and 'eng' is the three letter language code
 
 ### Step 2. Move the videos into Signbank 
 
-Command: http://signbank.science.ru.nl/dictionary/import_videos/ (works from your browser)
+Command: http://signbank.cls.ru.nl/dictionary/import_videos/ (works from your browser)
 
 If you get 'permission denied', the webserver doesn't have rights to move your files. You can change the permissions in your FTP tool.
 
