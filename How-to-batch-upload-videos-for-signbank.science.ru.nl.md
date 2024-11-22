@@ -1,3 +1,7 @@
+The API offers to upload a zipped file folder containing videos with the contents of the folder as described below.
+
+There is also a interactive page where you can upload a zip file and process the videos with preview, found under Manage Datasets -> Manage Media
+
 This manual assumes you have a [Ponyland](http://ponyland.science.ru.nl) account. If you don't have one, please contact Onno, who will have Wessel create one for you.
 
 ### Step 1. Put the files on Ponyland
