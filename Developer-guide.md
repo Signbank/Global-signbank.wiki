@@ -21,9 +21,13 @@ A quick overview of what Ansible does:
 * Sets up uwsgi (link between Apache and Signbank)
 * Sets up rc.local so everything starts automatically
 
-Whether you use Ansible or not, Signbank requires an existing database in the correct format to function correctly, and will not generate an emtpy one when you start the application. 
+After the Ansible playbook completed, there are two final steps to be completed:
+* Put the database file in place and make it writable. *Signbank requires an existing database in the correct format to function correctly, and will not generate an emtpy one when you start the application.** If this creates a problem for you, don't hesitate to reach out.
+* Put your domain/URL in the `ALLOWED_HOSTS` setting in `repo/signbank/settings/{the_settings_file_you_use}.py` 
 
-To serve static media (videos and images) only to users that are logged in, we use X-sendfile. If you cannot use Ansible to install it, use these commands:
+Our static media setup
+----------------------
+To serve static media (videos and images) only to users that are logged in, we use X-sendfile. The Ansible playbook should install this automatically. If you cannot use Ansible to install it, use these commands:
 
     https://raw.githubusercontent.com/nmaier/mod_xsendfile/master/mod_xsendfile.c
     apxs -cia mod_xsendfile.c
