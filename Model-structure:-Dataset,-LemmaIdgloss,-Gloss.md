@@ -1,0 +1,67 @@
+```mermaid
+erDiagram
+    Dataset {
+        CharField name
+        BooleanField is_public
+        TextField description
+        TextField conditions_of_use
+        TextField copyright
+        TextField reference
+        CharField acronym
+    }
+    SignLanguage {
+        CharField name
+        TextField description
+    }
+    LemmaIdgloss {
+        *none* *none*
+    }
+    Gloss {
+        BooleanField archived
+        BooleanField bsltf
+        BooleanField asltf
+        CharField aslgloss
+        *etc* *etc*
+    }
+    "Morpheme(Gloss)" {
+        FieldChoiceForeignKey mrpType
+    }
+    Dialect {
+        CharField name
+        TextField description
+    }
+    Language {
+        CharField name
+        CharField language_code_2char
+        CharField language_code_3char
+        TextField description
+    }
+    LemmaIdglossTranslation {
+        CharField text
+    }
+    Handshape {
+        IntegerField machine_value
+        CharField name
+        ColorField field_color
+    }
+    
+    
+    Dataset ||--o{ LemmaIdgloss : ""
+    Dataset }o--o{ Language : translation_language
+    Dataset }o--o| Language : default_language
+    Dataset ||--o{ SignLanguage : ""
+    
+    LemmaIdgloss ||--o{ Gloss : ""
+    LemmaIdgloss ||--o{ LemmaIdglossTranslation : ""
+    Language ||--o{ LemmaIdglossTranslation : ""
+    
+    SignLanguage ||--o{ Dialect : ""
+    Dialect }o--o{ Gloss : ""
+    SignLanguage }o--o{ Gloss : ""
+    
+    Gloss }o--|| Handshape : domhndsh
+    Gloss }o--|| Handshape : subhndsh
+    Gloss }o--|| Handshape : final_domhndsh
+    Gloss }o--|| Handshape : final_subhndsh
+    Gloss }o--o{ "Morpheme(Gloss)" : morphemePart
+```
