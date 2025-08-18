@@ -67,3 +67,57 @@ erDiagram
     Gloss }o--|| Handshape : final_subhndsh
     Gloss }o--o{ "Morpheme(Gloss)" : morphemePart
 ```
+
+# Gloss and Sense
+
+```mermaid
+erDiagram
+    Gloss {
+        BooleanField archived
+        BooleanField bsltf
+        BooleanField asltf
+        CharField aslgloss
+        *etc* *etc*
+    }
+    Language {
+        CharField name
+        CharField language_code_2char
+        CharField language_code_3char
+        TextField description
+    }
+    Sense {
+        *none* *none*
+    }
+    GlossSense {
+        IntegerField order
+    }
+    SenseTranslation {
+        *none* *none*
+    }
+    ExampleSentence {
+        FieldChoiceForeignKey sentenceType
+        BooleanField negative
+    }
+    Translation {
+        IntegerField index
+        IntegerField orderIndex
+    }
+    ExampleSentenceTranslation {
+        TextField text
+    }
+    Keyword {
+        CharField text
+    }
+    
+    GlossSense }o--|| Gloss : "gloss"
+    GlossSense }o--|| Sense : "sense"
+    Sense }o--o{ SenseTranslation : ""
+    Sense }o--o{ ExampleSentence : ""
+    ExampleSentenceTranslation }o--|| ExampleSentence : "examplesentence"
+    ExampleSentenceTranslation }o--|| Language : "language"
+    SenseTranslation }o--|| Language : "language"
+    SenseTranslation }o--o{ Translation : ""
+    Translation }o--|| Language : "language"
+    Translation }o--|| Gloss : "gloss"
+    Translation }o--|| Keyword : "translation"
+```
