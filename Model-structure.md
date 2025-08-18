@@ -107,17 +107,17 @@ erDiagram
     }
     Keyword {
         CharField text
-    }
+    }    
     
+    SenseTranslation }o--o{ Translation : ""
+    Translation }o--|| Gloss : "gloss"
+    Translation }o--|| Keyword : "translation"
+    Translation }o--|| Language : "language"    
     GlossSense }o--|| Gloss : "gloss"
     GlossSense }o--|| Sense : "sense"
     Sense }o--o{ SenseTranslation : ""
     Sense }o--o{ ExampleSentence : ""
-    ExampleSentenceTranslation }o--|| ExampleSentence : "examplesentence"
     ExampleSentenceTranslation }o--|| Language : "language"
+    ExampleSentenceTranslation }o--|| ExampleSentence : "examplesentence"
     SenseTranslation }o--|| Language : "language"
-    SenseTranslation }o--o{ Translation : ""
-    Translation }o--|| Language : "language"
-    Translation }o--|| Gloss : "gloss"
-    Translation }o--|| Keyword : "translation"
 ```
