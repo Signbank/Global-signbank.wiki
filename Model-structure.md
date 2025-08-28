@@ -121,3 +121,60 @@ erDiagram
     ExampleSentenceTranslation }o--|| ExampleSentence : "examplesentence"
     SenseTranslation }o--|| Language : "language"
 ```
+
+# AnnotatedSentence
+
+```mermaid
+erDiagram
+    Gloss {
+        BooleanField archived
+        BooleanField bsltf
+        BooleanField asltf
+        CharField aslgloss
+        etc etc
+    }
+    AnnotatedGloss {
+        BooleanField isRepresentative
+        FloatField starttime
+        FloatField endtime
+    }
+    AnnotatedSentence {
+        *none* *none*
+    }
+    AnnotatedSentenceTranslation {
+        TextField text
+    }
+    AnnotatedSentenceContext {
+        TextField text
+    }
+    AnnotatedSentenceSource {
+        CharField name
+        TextField source
+        TextField url
+    }
+    AnnotatedVideo {
+        FileField videofile
+        FileField eaffile
+        URLField url
+    }
+    Language {
+        CharField name
+        CharField language_code_2char
+        CharField language_code_3char
+        TextField description
+    }
+    
+    Dataset ||--o{ LemmaIdgloss : ""
+    LemmaIdgloss ||--o{ Gloss : ""
+    Gloss ||--o{ AnnotatedGloss : ""
+    AnnotatedGloss }o--|| AnnotatedSentence : ""
+    
+    Language ||--o{ AnnotatedSentenceTranslation : ""
+    Language ||--o{ AnnotatedSentenceContext : ""
+    
+    AnnotatedSentenceTranslation }o--|| AnnotatedSentence : ""
+    AnnotatedSentenceContext }o--|| AnnotatedSentence : ""
+    AnnotatedVideo ||--|| AnnotatedSentence : ""
+    AnnotatedVideo }o--o| AnnotatedSentenceSource : ""
+    Dataset ||--o{ AnnotatedSentenceSource : ""
+```
