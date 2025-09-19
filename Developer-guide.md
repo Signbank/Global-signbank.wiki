@@ -8,7 +8,7 @@ Tech stack
 
 Installation
 ------------
-Being easy to install was never a main goal when designing Signbank, and installing Signbank has caused headaches for more than one developer. To get around this, we have nowautomated the whole installation process with Ansible. [You can find all necessary Ansible playbooks here](https://gitlab.science.ru.nl/tsg-humlab/signbank-ansible), but even if you cannot use Ansible we recommend taking a look because it nicely outlines all the steps that need to be taken.
+Being easy to install was never a main goal when designing Signbank, and installing Signbank has caused headaches for more than one developer. To get around this, we have now automated the whole installation process with Ansible. [You can find all necessary Ansible playbooks here](https://gitlab.science.ru.nl/tsg-humlab/signbank-ansible), but even if you cannot use Ansible we recommend taking a look because it nicely outlines all the steps that need to be taken.
 
 A quick overview of what Ansible does:
 * Installs all required software packages. Important ones are imagemagick, ffmpeg and postfix.
@@ -21,9 +21,23 @@ A quick overview of what Ansible does:
 * Sets up uwsgi (link between Apache and Signbank)
 * Sets up rc.local so everything starts automatically
 
-After the Ansible playbook completed, there are two final steps to be completed:
-* Put the database file in place and make it writable. *Signbank requires an existing database in the correct format to function correctly, and will not generate an emtpy one when you start the application.** If this creates a problem for you, don't hesitate to reach out.
-* Put your domain/URL in the `ALLOWED_HOSTS` setting in `repo/signbank/settings/{the_settings_file_you_use}.py` 
+Manual configuration after the Ansible playbook completes:
+* You will need to put your domain/URL in the `ALLOWED_HOSTS` setting in `repo/signbank/settings/{the_settings_file_you_use}.py` 
+* You will need to set the setting `SIGNBANK_VERSION_CODE` to something other than the default, and create matching template folders
+
+Database
+--------
+Signbank uses Mysqlite as database, which in times of heavy traffic has turned out not to be the right choice. We want to switch to MySQL, but so far never acquired the time and/or funding to make it happen. 
+
+The above installation assumes you already have a Mysqlite .db file that you can simply put in place. If you want to start from scratch, Signbank at the moment will not generate an emtpy one when you start the application. Instead, you can:
+* Reach out to us and we send you the database file you need
+* Chris Handy from Leiden University tells us this also works:
+
+```
+develop.py makemigrations
+develop.py migrate
+develop.py createsuperuser
+```
 
 Our static media setup
 ----------------------
