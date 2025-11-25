@@ -98,6 +98,9 @@ erDiagram
         FieldChoiceForeignKey sentenceType
         BooleanField negative
     }
+    SenseExamplesentence {
+        IntegerField order
+    }
     Translation {
         IntegerField index
         IntegerField orderIndex
@@ -116,10 +119,11 @@ erDiagram
     GlossSense }o--|| Gloss : "gloss"
     GlossSense }o--|| Sense : "sense"
     Sense }o--o{ SenseTranslation : ""
-    Sense }o--o{ ExampleSentence : ""
-    ExampleSentenceTranslation }o--|| Language : "language"
-    ExampleSentenceTranslation }o--|| ExampleSentence : "examplesentence"
+    Sense }o--o| SenseExamplesentence : ""
+    SenseExamplesentence |o--o{ ExampleSentence : ""
     SenseTranslation }o--|| Language : "language"
+    ExampleSentenceTranslation }o--|| ExampleSentence : "examplesentence"
+    Language ||--o{ ExampleSentenceTranslation : ""
 ```
 
 # AnnotatedSentence
