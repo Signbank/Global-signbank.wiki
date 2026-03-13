@@ -56,7 +56,7 @@ Repository history and relations to other version of Signbank
 -------------------------------------------------------------
 This version of Signbank, called 'Global Signbank' was forked from the original version for Australian sign language, developed by Steve Cassidy on Bitbucket. It once started as the 'NGT Signbank', for the Dutch Signbank, but since then has been extended to be able to store multiple independent sign languages, mostly using grants secured by sign language researcher Onno Crasborn. Since Onno has left academia in 2023, the Global Signbank is maintained by the University of Amsterdam. At the time of writing, it is unclear whether there will be funding for the Global Signbank after 2024.
 
-There are various other Signbanks, some of which are also forks of the original Australian version, some of which are forks of our code base. The ASL Signbank (https://aslsignbank.haskins.yale.edu/) uses the same code base as the Global Signbank, but runs on another server and uses another configuration.
+There are various other Signbanks, some of which are also forks of the original Australian version, some of which are forks of our code base. The ASL Signbank (https://aslsignbank.com/) uses the same code base as the Global Signbank, but runs on another server and uses another configuration.
 
 Technical peculiarities
 ------------------------
